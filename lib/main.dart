@@ -29,6 +29,8 @@ import 'package:hanzishu/engine/dictionarymanager.dart';
 import 'package:hanzishu/ui/drillpage.dart';
 import 'package:hanzishu/engine/triemanager.dart';
 import 'package:hanzishu/engine/inputgamemanager.dart';
+import 'package:hanzishu/ui/dictionarysearchingpage.dart';
+import 'package:hanzishu/engine/dictionary.dart';
 
 import 'dart:io';
 import "package:hanzishu/utility.dart";
@@ -194,8 +196,10 @@ class _MyHomePageState extends State<MyHomePage> {
   final List<Widget> _children =
   [
     LaunchPage(), // Main
-    LessonsPage(),
-    InputZiPage(
+    LessonsPage(), // lesson
+    ToolsPage(), // Input Method
+    /*
+    InputZiPage( // dictionary page
       typingType: TypingType.DicSearchTyping,
       lessonId: 0,
       wordsStudy: '',
@@ -204,9 +208,14 @@ class _MyHomePageState extends State<MyHomePage> {
       showHint: HintType.Hint1,
       includeSkipSection: false,
       showSwitchMethod: false,
+    ),*/
+    DictionarySearchingPage(
+      dicStage: DictionaryStage.firstzis,
+      firstOrSearchingZiIndex: -1,
+      flashcardList: '',
+      dicCaller: DicCaller.Dictionary,
     ),
-    WordPage(),
-    ToolsPage(), // Input Method
+    WordPage(), // word puzzle
   ];
 
   onTappedBar(int index)
@@ -237,8 +246,8 @@ class _MyHomePageState extends State<MyHomePage> {
         items: [
           BottomNavigationBarItem(
             label: getString(565), // Home
-            icon: Icon(Icons.home_outlined),
-            activeIcon: Icon(Icons.home),
+            icon: const Icon(Icons.home_outlined),
+            activeIcon: const Icon(Icons.home),
           ),
           BottomNavigationBarItem(
             label: getString(91), // Lessons

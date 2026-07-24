@@ -33,9 +33,7 @@ class _MeWordState extends State<WordPage> {
   void initState() {
     super.initState();
 
-    setState(() {
-      currentLocale = theDefaultLocale;
-    });
+    currentLocale = theDefaultLocale;
   }
 
   double getSizeRatioWithLimit() {
@@ -91,6 +89,7 @@ class _MeWordState extends State<WordPage> {
       child: Stack(
         alignment: Alignment.center,
         children: [
+          /*
           Positioned(
             left: 18,
             child: IconButton(
@@ -100,6 +99,7 @@ class _MeWordState extends State<WordPage> {
               },
             ),
           ),
+          */
           Text(
             getString(670), //'Block Hanzi',
             textAlign: TextAlign.center,

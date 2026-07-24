@@ -632,13 +632,13 @@ var theComponentCategoryStringIdAndTypingCharsList=[
  ];
 
 var theComponentCombinationCharsList=[
-  ComponentCombinationChars("M", 322, "U", 345, "", 0, "木标本林未森末耒杯米求栋禾爪橡凹永棘承示乐楝东不束柬水禁小豕象"), // 出
-  ComponentCombinationChars("L", 343, "Y", 352, "", 0, "七比匕之己忌毛已巴也巳丫屯乙飞心气世弋羊"), // 记它礼祀
+  ComponentCombinationChars("M", 322, "U", 345, "", 0, "木标本林未森末耒杯米求栋禾爪橡凹永棘承示乐东不束柬水禁小豕象"), // 出
+  ComponentCombinationChars("L", 343, "Y", 352, "", 0, "七比匕之己忌毛巴也丫屯乙飞心气世弋羊"), // 记它礼祀
   ComponentCombinationChars("N", 348, "C", 317, "", 0, "门需贝见骨巾冉朋内肉舰而雨亡肺两甫脯月丹匝舟肓册禹"),
   ComponentCombinationChars("T", 319, "P", 320, "", 0, "丁打于牙尸轩乎了子抒孑户予矛护下手十干千尹牛才聿寸车年事丰"), // 卫邪阵阡
   ComponentCombinationChars("X", 350, "G", 321, "", 0, "乂双文丈戏幺女奴戈戋又皮袭爻父紊乡级线必龙纹及缀史吏"), //娥
   ComponentCombinationChars("A", 353, "E", 316, "H", 344, "人从入王炎井立巨火灸个玉金众工臣食亚全廿臾垂灶大一甘圭犬二夫耸三央开土耳夷弄士久"),
-  ComponentCombinationChars("B", 327, "S", 323, "V", 347, "日昌刁曰八白习儿臼冒夕兆母晶目歹多自专羽且非躬弓身竹旸丐"), //眼
+  ComponentCombinationChars("B", 327, "S", 323, "V", 347, "日昌刁八白习儿冒夕兆母晶目歹多自专羽且非躬弓身竹旸丐"), //眼
   ComponentCombinationChars("D", 326, "I", 342, "F", 349, "刀劢力卜步厂为书爿卡韦历广弗上厉万止羞方业乃虏丑"), //所
   ComponentCombinationChars("O", 315, "R", 325, "W", 324,"口回凸虽尺吕石唁斤川山言嘿我几盅州中品串磊虫蛔九丘叽戊皿斥缶戢矾四尽西尤丸凡酉酒瓦衣黑艮冲氏民兀洒熏酋革浊"),
   ComponentCombinationChars("Q", 351, "K", 346, "J", 318, "田便由长伸甲申偶电里钾果毋片笛鬼曳更佃禺重傀曲"), // 龟狸
