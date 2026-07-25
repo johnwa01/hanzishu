@@ -20,6 +20,7 @@ import 'package:hanzishu/engine/thirdpartylesson.dart';
 import 'package:hanzishu/ui/thirdpartylessonpage.dart';
 import 'package:hanzishu/ui/characterdecompositionpage.dart';
 import 'package:hanzishu/ui/shared/sequential_page_request.dart';
+import 'package:hanzishu/ui/top500typingselectionpage.dart';
 
 class ToolsPage extends StatefulWidget {
   @override

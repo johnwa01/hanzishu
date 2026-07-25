@@ -449,7 +449,7 @@ class _Top500TypingSelectionPageState
           typingType: TypingType.Custom,
           lessonId: groupId,
           wordsStudy: getTop500Group(groupId),
-          isSoundPrompt: true,
+          isSoundPrompt: false,
           inputMethod: InputMethod.Pinxin,
           showHint: HintType.Hint1,
           includeSkipSection: false,
