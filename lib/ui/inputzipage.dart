@@ -11,6 +11,7 @@ class InputZiPage extends StatelessWidget {
   final HintType showHint;
   final bool includeSkipSection;
   final bool showSwitchMethod;
+  final String? pageTitle;
 
   const InputZiPage({
     required this.typingType,
@@ -21,6 +22,7 @@ class InputZiPage extends StatelessWidget {
     required this.showHint,
     required this.includeSkipSection,
     required this.showSwitchMethod,
+    this.pageTitle,
   });
 
   @override
@@ -34,6 +36,7 @@ class InputZiPage extends StatelessWidget {
       showHint: showHint,
       includeSkipSection: includeSkipSection,
       showSwitchMethod: showSwitchMethod,
+      pageTitle: pageTitle,
     );
   }
 }

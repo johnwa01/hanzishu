@@ -6,6 +6,7 @@ import 'package:hanzishu/ui/componentpage.dart';
 import 'package:hanzishu/ui/inputzihelppage.dart';
 import 'package:hanzishu/ui/typingselectionpage.dart';
 import 'package:hanzishu/ui/typingcomponentselectionpage.dart';
+import 'package:hanzishu/ui/top500typingselectionpage.dart';
 import 'package:hanzishu/ui/componentcombinationselectionpage.dart';
 import 'package:hanzishu/ui/typingapppage.dart';
 import 'package:hanzishu/variables.dart';
@@ -523,6 +524,19 @@ class _ToolsPageState extends State<ToolsPage> {
                           Navigator.push(
                             context,
                             MaterialPageRoute(builder: (context) => TypingSelectionPage()),
+                          );
+                        },
+                      ),
+                      _buildSmallPracticeCard(
+                        width: cardWidth,
+                        title: getString(706), // "Top 500 Hanzi"
+                        subtitle: getString(707),
+                        icon: Icons.format_list_numbered_rounded,
+                        color: Colors.indigo,
+                        onTap: () {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(builder: (context) => Top500TypingSelectionPage()),
                           );
                         },
                       ),

@@ -327,7 +327,7 @@ var theZiForExpandedReviewExerciseList=[
   //ZiWithComponentsAndStrokes("道", [], "E21.png,E51.png", 0),
   //ZiWithComponentsAndStrokes("俱", [], "E42.png,E51.png", 0),
   ////ZiWithComponentsAndStrokes("梅", [], "E42.png,E51.png", 0),
- // ZiWithComponentsAndStrokes("摩", [], "E32.png,E13.png", 0),
+  // ZiWithComponentsAndStrokes("摩", [], "E32.png,E13.png", 0),
   //ZiWithComponentsAndStrokes("京", [], "E21.png,E52.png", 0),
   ////ZiWithComponentsAndStrokes("匈", [], "E21.png,E52.png", 0),
   ////ZiWithComponentsAndStrokes("敌", [], "E43.png,E54.png", 0),
@@ -629,13 +629,13 @@ var theComponentCategoryStringIdAndTypingCharsList=[
   ComponentCategoryStringIdAndTypingChars(324, "W", "山缶川州"), ///*仪养均兑温实兴热*/"), // linear dots
   ComponentCategoryStringIdAndTypingChars(350, "X", "乂文丈女戈戋又皮父必及史吏"), ///*攸烧降夜越葱*/"), // cross legs
   ComponentCategoryStringIdAndTypingChars(352, "Y", "丫羊"), ///*道班蛇函祸衩前鬲*/"), // other dots
- ];
+];
 
 var theComponentCombinationCharsList=[
-  ComponentCombinationChars("M", 322, "U", 345, "", 0, "木标本林未森末耒杯米求栋禾爪橡凹永棘承示乐东不束柬水禁小豕象"), // 出
+  ComponentCombinationChars("M", 322, "U", 345, "", 0, "本标木林森耒杯米求栋禾爪橡凹永棘承示乐东不束柬水禁小豕象"), // 出
   ComponentCombinationChars("L", 343, "Y", 352, "", 0, "七比匕之己忌毛巴也丫屯乙飞心气世弋羊"), // 记它礼祀
   ComponentCombinationChars("N", 348, "C", 317, "", 0, "门需贝见骨巾冉朋内肉舰而雨亡肺两甫脯月丹匝舟肓册禹"),
-  ComponentCombinationChars("T", 319, "P", 320, "", 0, "丁打于牙尸轩乎了子抒孑户予矛护下手十干千尹牛才聿寸车年事丰"), // 卫邪阵阡
+  ComponentCombinationChars("T", 319, "P", 320, "", 0, "丁打于牙尸轩乎了子抒户予矛护下手十干千尹牛才聿寸车年事丰"), // 卫邪阵阡
   ComponentCombinationChars("X", 350, "G", 321, "", 0, "乂双文丈戏幺女奴戈戋又皮袭爻父紊乡级线必龙纹及缀史吏"), //娥
   ComponentCombinationChars("A", 353, "E", 316, "H", 344, "人从入王炎井立巨火灸个玉金众工臣食亚全廿臾垂灶大一甘圭犬二夫耸三央开土耳夷弄士久"),
   ComponentCombinationChars("B", 327, "S", 323, "V", 347, "日昌刁八白习儿冒夕兆母晶目歹多自专羽且非躬弓身竹旸丐"), //眼
@@ -643,6 +643,27 @@ var theComponentCombinationCharsList=[
   ComponentCombinationChars("O", 315, "R", 325, "W", 324,"口回凸虽尺吕石唁斤川山言嘿我几盅州中品串磊虫蛔九丘叽戊皿斥缶戢矾四尽西尤丸凡酉酒瓦衣黑艮冲氏民兀洒熏酋革浊"),
   ComponentCombinationChars("Q", 351, "K", 346, "J", 318, "田便由长伸甲申偶电里钾果毋片笛鬼曳更佃禺重傀曲"), // 龟狸
 ];
+
+String theTop500CharsList = "的一是了我不人在他有这个上们来到时大地为子中你说生国年着就那和要她出也得里后自以会家可下而过天去能对小多然于心学么之都好看起发当没成只如事把还用第样道想作种开美总从无情己面最女但现前些所同日手又行意动方期它头经长儿回位分爱老因很给名法间斯知世什两次使身者被高已亲其进此话常与活正感见明问力理尔点文几定本公特做外孩相西果走将月十实向声车全信重三机工物气每并别真打太新比才便夫再书部水像眼等体却加电主界门利海受听表德少克代员许先口由死安写性马光白或住难望教命花结乐色更拉东神记处让母父应直字场平报友关放至张认接告入笑内英军候民岁往何度山觉路带万男边风解叫任金快原吃妈变通师立象数四失满战远格士音轻目条呢病始达深完今提求清王化空业思切怎非找片罗钱吗语元喜曾离飞科言干流欢约各即指合反题必该论交终林请医晚制球决传画保读运及则房早院量苦火布品近坐产答星精视五连司巴奇管类未朋且婚台夜青北队久乎越观落尽形影红爸百令周吧识步希亚术留市半热送兴造谈容极随演收首根讲整式取照办强石古华拿计您装似足双妻尼转诉米称丽客南领节衣站黑刻统断福城故历惊脸选包紧争另建维绝树系伤示愿持千史谁准联妇纪基买志静阿诗独复痛消社算义竟确酒";
+
+const int kTop500GroupSize = 50;
+const int kTop500GroupCount = 10;
+
+String getTop500Group(int groupId) {
+  if (groupId < 0 || groupId >= kTop500GroupCount) {
+    throw RangeError.range(groupId, 0, kTop500GroupCount - 1, 'groupId');
+  }
+
+  final start = groupId * kTop500GroupSize;
+  final end = start + kTop500GroupSize;
+
+  if (theTop500CharsList.length < end) {
+    throw StateError('theTop500CharsList must contain at least $end characters.');
+  }
+
+  return theTop500CharsList.substring(start, end);
+}
+
 
 /* list including non-basic chars
 var theComponentCombinationCharsList=[

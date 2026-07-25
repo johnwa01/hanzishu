@@ -48,7 +48,8 @@ class InputZiWidget extends StatefulWidget {
   final HintType showHint;
   final bool includeSkipSection;
   final bool showSwitchMethod;
-  InputZiWidget({required this.typingType, required this.lessonId, required this.wordsStudy, required this.isSoundPrompt, required this.inputMethod, required this.showHint, required this.includeSkipSection, required this.showSwitchMethod});
+  final String? pageTitle;
+  InputZiWidget({required this.typingType, required this.lessonId, required this.wordsStudy, required this.isSoundPrompt, required this.inputMethod, required this.showHint, required this.includeSkipSection, required this.showSwitchMethod, this.pageTitle});
   @override
   _InputZiWidgetState createState() => new _InputZiWidgetState();
 }
@@ -1990,6 +1991,10 @@ class _InputZiWidgetState extends State<InputZiWidget> {
     }
     else if (typingType == TypingType.ThirdParty) {
       title = getString(518)/*'Typing exercises'*/;
+    }
+
+    if (widget.pageTitle != null && widget.pageTitle!.isNotEmpty) {
+      title = widget.pageTitle!;
     }
 
     // first index is for explaination
