@@ -722,4 +722,5 @@ var theString_en_US = [
   Local(712, "Practice 50 Hanzi in this group"),
   Local(713, "Each exercise uses only the letters shown above."),
   Local(714, "Practice typing characters using only\n2–3 letters."),
+  Local(715, "Practice typing the commonly used characters."),
 ];

@@ -63,7 +63,7 @@ class _TypingSelectionPageState extends State<TypingSelectionPage> {
       backgroundColor: _pageBottom,
       appBar: AppBar(
         title: Text(
-          "Commonly Used Hanzi",
+          getString(107), //"Commonly Used Hanzi",
           style: TextStyle(
             color: _deepText,
             fontWeight: FontWeight.w700,
@@ -139,7 +139,7 @@ class _TypingSelectionPageState extends State<TypingSelectionPage> {
         final bool isNarrow = constraints.maxWidth < 620;
 
         final textColumn = Text(
-          "Practice typing the most commonly used characters.",
+          getString(715), //"Practice typing the commonly used characters.",
           textAlign: isNarrow ? TextAlign.center : TextAlign.start,
           style: TextStyle(
             color: _mutedText,
