@@ -49,7 +49,9 @@ class InputZiWidget extends StatefulWidget {
   final bool includeSkipSection;
   final bool showSwitchMethod;
   final String? pageTitle;
-  InputZiWidget({required this.typingType, required this.lessonId, required this.wordsStudy, required this.isSoundPrompt, required this.inputMethod, required this.showHint, required this.includeSkipSection, required this.showSwitchMethod, this.pageTitle});
+  final bool showCustomTypingAsSingleCharacter;
+
+  InputZiWidget({required this.typingType, required this.lessonId, required this.wordsStudy, required this.isSoundPrompt, required this.inputMethod, required this.showHint, required this.includeSkipSection, required this.showSwitchMethod, this.pageTitle, this.showCustomTypingAsSingleCharacter = false,});
   @override
   _InputZiWidgetState createState() => new _InputZiWidgetState();
 }
@@ -235,8 +237,13 @@ class _InputZiWidgetState extends State<InputZiWidget> {
         PrimitiveWrapper charIndex = PrimitiveWrapper(-1);
         String sentence = ThirdPartyLesson.getSentenceAndCharIndex(wordsStudy, 0, charIndex);
 
-        TextToSpeech.speak(
-            "zh-CN", sentence);
+        if (widget.showCustomTypingAsSingleCharacter) {
+          TextToSpeech.speak("zh-CN", sentence.substring(0, 1));
+        }
+        else {
+          TextToSpeech.speak(
+              "zh-CN", sentence);
+        }
       }
       else {
         if (!((typingType == TypingType.FirstTyping || typingType == TypingType.LeadComponents || typingType == TypingType.ExpandedReview) && (currentIndex == -1))) {
@@ -2909,31 +2916,14 @@ class _InputZiWidgetState extends State<InputZiWidget> {
         return showGameInput(currentTypingChar);
       }
 
-      return Row(
-          children: <Widget>[
-            SizedBox(width: fontSize),
-            Text(
-                promptStr,
-                style: TextStyle(fontSize: fontSize * 1.2),
-                textAlign: TextAlign.left
-            ),
-
-            GestureDetector(
-              onTap: () {
-                TextToSpeech.speak("zh-CN", currentTypingChar);
-              },
-              child: Text(
-                  currentTypingChar,
-                  style: TextStyle(fontSize: fontSize * 3.0, fontWeight: FontWeight.bold, color: Colors.orangeAccent),
-                  textAlign: TextAlign.left
-              ),
-            ),
-          ]
-      );
+      return showCurrentTypingCharRow(promptStr, fontSize);
     }
     else if (typingType == TypingType.FromLessons || typingType == TypingType.ThirdParty || typingType == TypingType.Custom) {
       if (showHint == HintType.Game) {
         return showGameInput(currentTypingChar);
+      }
+      else if (typingType == TypingType.Custom && widget.showCustomTypingAsSingleCharacter) {
+        return showCurrentTypingCharRow(promptStr, fontSize);
       }
       else {
         return getInputSentence(typingType!, currentIndex, promptStr, fontSize);
@@ -2942,6 +2932,30 @@ class _InputZiWidgetState extends State<InputZiWidget> {
     else {
       return SizedBox(width: 0.0, height: 0.0);
     }
+  }
+
+  Widget showCurrentTypingCharRow(String promptStr, double fontSize) {
+    return Row(
+        children: <Widget>[
+          SizedBox(width: fontSize),
+          Text(
+              promptStr,
+              style: TextStyle(fontSize: fontSize * 1.2),
+              textAlign: TextAlign.left
+          ),
+
+          GestureDetector(
+            onTap: () {
+              TextToSpeech.speak("zh-CN", currentTypingChar);
+            },
+            child: Text(
+                currentTypingChar,
+                style: TextStyle(fontSize: fontSize * 3.0, fontWeight: FontWeight.bold, color: Colors.orangeAccent),
+                textAlign: TextAlign.left
+            ),
+          ),
+        ]
+    );
   }
 
   // Note: TODO this function doesn't handle the case with non-common chinese characters

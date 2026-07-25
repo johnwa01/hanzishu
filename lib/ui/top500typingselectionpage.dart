@@ -455,6 +455,7 @@ class _Top500TypingSelectionPageState
           includeSkipSection: false,
           showSwitchMethod: false,
           pageTitle: getString(706),
+          showCustomTypingAsSingleCharacter: true,
         ),
       ),
     );

@@ -12,6 +12,7 @@ class InputZiPage extends StatelessWidget {
   final bool includeSkipSection;
   final bool showSwitchMethod;
   final String? pageTitle;
+  final bool showCustomTypingAsSingleCharacter;
 
   const InputZiPage({
     required this.typingType,
@@ -23,6 +24,7 @@ class InputZiPage extends StatelessWidget {
     required this.includeSkipSection,
     required this.showSwitchMethod,
     this.pageTitle,
+    this.showCustomTypingAsSingleCharacter = false,
   });
 
   @override
@@ -37,6 +39,8 @@ class InputZiPage extends StatelessWidget {
       includeSkipSection: includeSkipSection,
       showSwitchMethod: showSwitchMethod,
       pageTitle: pageTitle,
+      showCustomTypingAsSingleCharacter:
+      showCustomTypingAsSingleCharacter,
     );
   }
 }
