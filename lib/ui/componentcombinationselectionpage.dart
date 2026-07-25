@@ -200,7 +200,7 @@ class _ComponentCombinationSelectionPageState extends State<ComponentCombination
           color: _softBorder,
         );
         final subtitle = Text(
-          "Practice typing characters using only\n2–3 letters.",
+          getString(714), //"Practice typing characters using only\n2–3 letters.",
           textAlign: narrow ? TextAlign.center : TextAlign.left,
           style: TextStyle(
             color: _mutedText,
@@ -477,7 +477,7 @@ class _ComponentCombinationSelectionPageState extends State<ComponentCombination
           ),
           SizedBox(width: 10 * ui),
           Text(
-            "Each exercise uses only the letters shown above.",
+            getString(713), //"Each exercise uses only the letters shown above.",
             style: TextStyle(
               color: _mutedText,
               fontSize: 14.5 * ui,

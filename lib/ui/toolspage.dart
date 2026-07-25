@@ -517,19 +517,6 @@ class _ToolsPageState extends State<ToolsPage> {
                       ),
                       _buildSmallPracticeCard(
                         width: cardWidth,
-                        title: getString(107), //"Commonly Used Hanzi",
-                        subtitle: getString(593), /*"Practice the most\ncommonly used Hanzi.",*/
-                        icon: Icons.text_fields_rounded,
-                        color: Colors.redAccent,
-                        onTap: () {
-                          Navigator.push(
-                            context,
-                            MaterialPageRoute(builder: (context) => TypingSelectionPage()),
-                          );
-                        },
-                      ),
-                      _buildSmallPracticeCard(
-                        width: cardWidth,
                         title: getString(706), // "Top 500 Hanzi"
                         subtitle: getString(707),
                         icon: Icons.format_list_numbered_rounded,
@@ -538,6 +525,19 @@ class _ToolsPageState extends State<ToolsPage> {
                           Navigator.push(
                             context,
                             MaterialPageRoute(builder: (context) => Top500TypingSelectionPage()),
+                          );
+                        },
+                      ),
+                      _buildSmallPracticeCard(
+                        width: cardWidth,
+                        title: getString(107), //"Commonly Used Hanzi",
+                        subtitle: getString(593), /*"Practice the most\ncommonly used Hanzi.",*/
+                        icon: Icons.text_fields_rounded,
+                        color: Colors.redAccent,
+                        onTap: () {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(builder: (context) => TypingSelectionPage()),
                           );
                         },
                       ),
