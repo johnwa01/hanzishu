@@ -74,7 +74,7 @@ class _TypingSelectionPageState extends State<TypingComponentSelectionPage> {
       backgroundColor: _pageBottom,
       appBar: AppBar(
         title: Text(
-          "Component Typing",
+          getString(717), //"Component Typing",
           style: TextStyle(
             color: _deepText,
             fontWeight: FontWeight.w700,
@@ -150,7 +150,7 @@ class _TypingSelectionPageState extends State<TypingComponentSelectionPage> {
         final bool isNarrow = constraints.maxWidth < 620;
 
         final textColumn = Text(
-          "Practice typing components\nby their characteristics.",
+          getString(716), // "Practice typing components\nby their characteristics.",
           textAlign: isNarrow ? TextAlign.center : TextAlign.start,
           style: TextStyle(
             color: _deepText,
@@ -335,7 +335,7 @@ class _TypingSelectionPageState extends State<TypingComponentSelectionPage> {
         SizedBox(width: 12 * ratio),
         Expanded(
           child: Text(
-            "Components grouped by their characteristics",
+            getString(718), //"Components grouped by their characteristics",
             style: TextStyle(
               color: _mutedText,
               fontSize: 13.5 * ratio,
@@ -362,7 +362,7 @@ class _TypingSelectionPageState extends State<TypingComponentSelectionPage> {
               ),
               SizedBox(width: 6 * ratio),
               Text(
-                "23 groups",
+                getString(719), //"23 groups",
                 style: TextStyle(
                   color: _brandPurple,
                   fontSize: 12.5 * ratio,
@@ -555,51 +555,51 @@ class _TypingSelectionPageState extends State<TypingComponentSelectionPage> {
 
     switch (letter.toUpperCase()) {
       case 'A':
-        return legs.copyWith(title: 'Human Legs');
+        return legs.copyWith(title: getString(353)); //'Human Legs'
       case 'B':
-        return mouth.copyWith(title: 'Up & Down Mouth');
+        return mouth.copyWith(title: getString(327)); //'Up & Down Mouth'
       case 'C':
-        return mouth.copyWith(title: 'Right-Open Mouth');
+        return mouth.copyWith(title: getString(317)); //'Right-Open Mouth'
       case 'D':
-        return shapes.copyWith(title: 'Kitchen Knife');
+        return shapes.copyWith(title: getString(326)); //'Kitchen Knife'
       case 'E':
-        return strokes.copyWith(title: 'Horizontal Lines');
+        return strokes.copyWith(title: getString(316)); //'Horizontal Lines'
       case 'F':
-        return shapes.copyWith(title: 'Cliff');
+        return shapes.copyWith(title: getString(349)); //'Cliff'
       case 'G':
-        return shapes.copyWith(title: 'Triangle');
+        return shapes.copyWith(title: getString(321)); //'Triangle'
       case 'H':
-        return shapes.copyWith(title: 'Grass');
+        return shapes.copyWith(title: getString(344)); //'Grass'
       case 'I':
-        return strokes.copyWith(title: 'Vertical Line');
+        return strokes.copyWith(title: getString(342)); //'Vertical Lines'
       case 'K':
-        return shapes.copyWith(title: 'K Shape');
+        return shapes.copyWith(title: getString(346)); //'K Shape'
       case 'L':
-        return strokes.copyWith(title: 'L Shape');
+        return strokes.copyWith(title: getString(343)); //'L Shape'
       case 'M':
-        return legs.copyWith(title: 'Three Legs');
+        return legs.copyWith(title: getString(322)); //'Three Legs'
       case 'N':
-        return mouth.copyWith(title: 'Bottom-Open Mouth');
+        return mouth.copyWith(title: getString(348)); //'Bottom-Open Mouth'
       case 'O':
-        return mouth.copyWith(title: 'Mouth');
+        return mouth.copyWith(title: getString(460)); //'Mouth'
       case 'P':
-        return shapes.copyWith(title: 'Ear');
+        return shapes.copyWith(title: getString(320)); //'Ear'
       case 'Q':
-        return mouth.copyWith(title: 'Four Mouths');
+        return mouth.copyWith(title: getString(351)); //'Four Mouths'
       case 'R':
-        return legs.copyWith(title: 'Left & Right Legs');
+        return legs.copyWith(title: getString(325)); //'Left & Right Legs'
       case 'S':
-        return mouth.copyWith(title: 'Left-Open Mouth');
+        return mouth.copyWith(title: getString(323)); //'Left-Open Mouth'
       case 'T':
-        return shapes.copyWith(title: 'T Shape');
+        return shapes.copyWith(title: getString(319)); //'T Shape'
       case 'U':
-        return mouth.copyWith(title: 'Top-Open Mouth');
+        return mouth.copyWith(title: getString(345)); //'Top-Open Mouth'
       case 'V':
-        return legs.copyWith(title: 'Divided Legs');
+        return legs.copyWith(title: getString(347)); //'Divided Legs'
       case 'X':
-        return legs.copyWith(title: 'Crossed Legs');
+        return legs.copyWith(title: getString(350)); //'Crossed Legs'
       case 'Y':
-        return shapes.copyWith(title: 'Y Shape');
+        return shapes.copyWith(title: getString(352)); //'Y Shape'
       default:
         return shapes.copyWith(title: fallbackTitle);
     }

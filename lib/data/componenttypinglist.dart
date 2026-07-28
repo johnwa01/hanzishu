@@ -607,7 +607,7 @@ var theComponentCategoryStringIdAndTypingCharsList=[
   ComponentCategoryStringIdAndTypingChars(353, "A", "人入火个金食臾大犬夫央夷久"), ///*庚椿筷*/"), // human legs
   ComponentCategoryStringIdAndTypingChars(327, "B", "日曰白臼母目自且身"), ///*帽衰棺埠值唧殷*/"), // two mouths
   ComponentCategoryStringIdAndTypingChars(317, "C", "亡"), ///*枢宦*/"), // open to sides
-  ComponentCategoryStringIdAndTypingChars(326, "D", "刀力为书韦弗万方乃丑"), ///*溜姊弟*/"), // mouth with teeth
+  ComponentCategoryStringIdAndTypingChars(326, "D", "刀力为书韦万方乃丑"), ///*溜姊弟*/"), // mouth with teeth
   ComponentCategoryStringIdAndTypingChars(316, "E", "王玉工巨立臣亚垂一二三土士"), ///*疟糕集御*/"), // 工 shape
   ComponentCategoryStringIdAndTypingChars(349, "F", "厂广"), ///*后痊鹿泼畴拜搓判滤佑须浓所*/"), // cliff shape
   ComponentCategoryStringIdAndTypingChars(321, "G", "幺乡"), ///*拚层拟展亥终丝紧缘髦袁派祭*/"), // triangle
@@ -621,7 +621,7 @@ var theComponentCategoryStringIdAndTypingCharsList=[
   ComponentCategoryStringIdAndTypingChars(315, "O", "口凸石言丘中串虫皿四西酉黑熏革"), ///*徊勤囊腰临置曾*/"), // one mouth
   ComponentCategoryStringIdAndTypingChars(320, "P", "尸户卫尹聿"), ///*楣陪却哪顾假睁肃逮庸捷凄谦*/"), // knife shape
   ComponentCategoryStringIdAndTypingChars(351, "Q", "田由甲申电里果毋鬼曳更禺重曲"), ///*惯龟阐碑嫂穗碘槽*/"), // four mouths
-  ComponentCategoryStringIdAndTypingChars(325, "R", "尺几九衣艮斤瓦氏我戊戢龙民斥丸兀"), ///*兔枫抚沈溉痹*/"), // strange legs
+  ComponentCategoryStringIdAndTypingChars(325, "R", "尺几九衣艮斤瓦氏我弗戊戢龙民斥丸兀"), ///*兔枫抚沈溉痹*/"), // strange legs
   ComponentCategoryStringIdAndTypingChars(323, "S", "刁习夕歹专弓丐"), ///*司敢今蛋甬劲然烫忽黎巧写驰呜鸣兜剥帚侯*/"), // southwest
   ComponentCategoryStringIdAndTypingChars(319, "T", "丁于牙乎了子孑予事矛下手十干千牛才寸车年丰"), ///*坷*/"), // T shape
   ComponentCategoryStringIdAndTypingChars(345, "U", "凹"), ///*画收拙逆*/"), // north
@@ -639,7 +639,7 @@ var theComponentCombinationCharsList=[
   ComponentCombinationChars("X", 350, "G", 321, "", 0, "乂双文丈戏幺女奴戈戋又皮袭爻父紊乡级线必龙纹及缀史吏"), //娥
   ComponentCombinationChars("A", 353, "E", 316, "H", 344, "人从入王炎井立巨火灸个玉金众工臣食亚全廿臾垂灶大一甘圭犬二夫耸三央开土耳夷弄士久"),
   ComponentCombinationChars("B", 327, "S", 323, "V", 347, "日昌刁八白习儿冒夕兆母晶目歹多自专羽且非躬弓身竹旸丐"), //眼
-  ComponentCombinationChars("D", 326, "I", 342, "F", 349, "刀劢力卜步厂为书爿卡韦历广弗上厉万止羞方业乃虏丑"), //所
+  ComponentCombinationChars("D", 326, "I", 342, "F", 349, "刀劢力卜步厂为书爿卡韦历广上厉万止羞方业乃虏丑"), //所弗
   ComponentCombinationChars("O", 315, "R", 325, "W", 324,"口回凸虽尺吕石唁斤川山言嘿我几盅州中品串磊虫蛔九丘叽戊皿斥缶戢矾四尽西尤丸凡酉酒瓦衣黑艮冲氏民兀洒熏酋革浊"),
   ComponentCombinationChars("Q", 351, "K", 346, "J", 318, "田便由长伸甲申偶电里钾果毋片笛鬼曳更佃禺重傀曲"), // 龟狸
 ];
