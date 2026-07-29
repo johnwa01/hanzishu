@@ -215,7 +215,9 @@ class _MyHomePageState extends State<MyHomePage> {
       flashcardList: '',
       dicCaller: DicCaller.Dictionary,
     ),
-    WordPage(), // word puzzle
+    const WordPage(
+      isRootPage: true,
+    ), // Block Hanzi root page
   ];
 
   onTappedBar(int index)

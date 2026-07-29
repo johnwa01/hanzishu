@@ -480,7 +480,11 @@ class _LaunchPageState extends State<LaunchPage> {
             onTap: () {
               Navigator.push(
                 context,
-                MaterialPageRoute(builder: (context) => WordPage()),
+                MaterialPageRoute(
+                  builder: (context) => const WordPage(
+                    isRootPage: false,
+                  ),
+                ),
               );
             },
           ),

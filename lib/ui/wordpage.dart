@@ -21,6 +21,13 @@ import 'package:hanzishu/ui/thirdpartylessonpage.dart';
 import 'package:hanzishu/engine/studywords.dart';
 
 class WordPage extends StatefulWidget {
+  final bool isRootPage;
+
+  const WordPage({
+    /*super.key,*/
+    this.isRootPage = true,
+  });
+
   @override
   _MeWordState createState() => _MeWordState();
 }
@@ -89,17 +96,20 @@ class _MeWordState extends State<WordPage> {
       child: Stack(
         alignment: Alignment.center,
         children: [
-          /*
-          Positioned(
-            left: 18,
-            child: IconButton(
-              icon: Icon(Icons.arrow_back, color: Colors.white, size: 30),
-              onPressed: () {
-                Navigator.of(context).pop();
-              },
+          if (!widget.isRootPage)
+            Positioned(
+              left: 18,
+              child: IconButton(
+                icon: const Icon(
+                  Icons.arrow_back,
+                  color: Colors.white,
+                  size: 30,
+                ),
+                onPressed: () {
+                  Navigator.of(context).pop();
+                },
+              ),
             ),
-          ),
-          */
           Text(
             getString(670), //'Block Hanzi',
             textAlign: TextAlign.center,
