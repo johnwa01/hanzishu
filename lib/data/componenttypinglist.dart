@@ -614,7 +614,7 @@ var theComponentCategoryStringIdAndTypingCharsList=[
   ComponentCategoryStringIdAndTypingChars(344, "H", "井廿甘耳"), ///*莽带舞散媾基*/"), // horizontal
   ComponentCategoryStringIdAndTypingChars(342, "I", "卜爿上止业"), ///*攸创览卓性将背涉尚面延胥犀债徒*/"), // vertical
   //ComponentCategoryStringIdAndTypingChars(318, "J", ""), ///*劣吻须受段疙锌临简昂泖印玺角馅猪貌*/"), // arc
-  ComponentCategoryStringIdAndTypingChars(346, "K", "长片"), ///*洗渚降技晴择*/"), // cross shape
+  ComponentCategoryStringIdAndTypingChars(346, "K", "片长"), ///*洗渚降技晴择*/"), // cross shape
   ComponentCategoryStringIdAndTypingChars(343, "L", "毛七匕己已巳巴也屯乙之飞心气世弋"), ///*断乱延花沏皆凯创甩迅贰*/"), // northeast
   ComponentCategoryStringIdAndTypingChars(322, "M", "木本未末耒小米求禾爪永承示乐东不束柬水豕象"), ///*炼剥潘茶聚缘琢刺恭秉*/"), // three legs
   ComponentCategoryStringIdAndTypingChars(348, "N", "门贝见巾冉内肉而雨两甫月丹舟册禹"), ///*同周奂滑遍沛制憋离肾索*/"), // south
@@ -632,7 +632,7 @@ var theComponentCategoryStringIdAndTypingCharsList=[
 ];
 
 var theComponentCombinationCharsList=[
-  ComponentCombinationChars("M", 322, "U", 345, "", 0, "本标木林森耒杯米求栋禾爪橡凹永棘承示乐东不束柬水禁小豕象"), // 出
+  ComponentCombinationChars("M", 322, "U", 345, "", 0, "本标木林森杯米求栋禾爪橡凹永棘承示乐东不束柬水禁小豕象"), // 出
   ComponentCombinationChars("L", 343, "Y", 352, "", 0, "七比匕之己忌毛巴也丫屯乙飞心气世弋羊"), // 记它礼祀
   ComponentCombinationChars("N", 348, "C", 317, "", 0, "门需贝见骨巾冉朋内肉舰而雨亡肺两甫脯月丹匝舟肓册禹"),
   ComponentCombinationChars("T", 319, "P", 320, "", 0, "丁打于牙尸轩乎了子抒户予矛护下手十干千尹牛才聿寸车年事丰"), // 卫邪阵阡

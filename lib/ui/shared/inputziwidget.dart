@@ -3699,8 +3699,15 @@ class _InputZiWidgetState extends State<InputZiWidget> {
       theIsBackArrowExit = false;
       Navigator.of(context).pop(); // out this dialog
       Navigator.of(context).pop(); // to the lesson page
-      // these two types support multiple sentences which is actually another layer. so pop one more time.
-      if (typingType == TypingType.ThirdParty || typingType == TypingType.Custom) {
+      // Third-party and most custom exercises have an additional wrapper page,
+      // so they normally need one more pop. The Top 500 exercise is launched
+      // directly from Top500TypingSelectionPage, so that extra pop would also
+      // remove the group-selection page and incorrectly return to its parent.
+      final isTop500Exercise =
+          typingType == TypingType.Custom && widget.pageTitle == getString(706);
+
+      if (typingType == TypingType.ThirdParty ||
+          (typingType == TypingType.Custom && !isTop500Exercise)) {
         Navigator.of(context).pop();
       }
     }
