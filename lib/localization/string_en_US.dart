@@ -616,7 +616,7 @@ var theString_en_US = [
   Local(606, "Need help? Check the Tutorial first. It will answer 90% of your questions."),
   Local(607, "1. START HERE"),
   Local(608, "Start Tutorial"),
-  Local(609, "Your First\nChinese Characters"),
+  Local(609, "Your First Chinese Characters:\nType the key of similar looking upper case letter"),
   Local(610, "Start ->"),
   Local(611, 'English keys to represent Chinese components'),
   Local(612, "Start Learning"),
