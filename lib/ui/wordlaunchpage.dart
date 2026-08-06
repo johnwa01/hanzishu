@@ -188,8 +188,8 @@ class _WordLaunchPageState extends State<WordLaunchPage> with SingleTickerProvid
     if (_isThirdPartyTextbook()) {
       return _buildActionCard(
         icon: Icons.keyboard_rounded,
-        title: 'Typing Practice',
-        subtitle: 'Read and type Hanzi from this lesson.',
+        title: getString(721), //'Typing Practice',
+        subtitle: getString(720), //'Read and type Hanzi from this lesson.',
         isPrimary: true,
         onTap: () {
           _prepareThirdPartyLessonIfNeeded();

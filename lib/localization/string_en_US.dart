@@ -727,4 +727,6 @@ var theString_en_US = [
   Local(717, "Typing Components"),
   Local(718, "Components grouped by their characteristics"),
   Local(719, "23 Groups"),
+  Local(720, "Read and type Hanzi from this lesson."),
+  Local(721, "Typing Practice"),
 ];
