@@ -345,6 +345,13 @@ class _LaunchPageState extends State<LaunchPage> {
                   spacing: 18 * getSizeRatioWithLimit(),
                   runSpacing: 6 * getSizeRatioWithLimit(),
                   children: [
+                    getDiscoverTextLink(
+                         "🎯 ${getString(722)}",
+                      theDefaultLocale == "zh_CN"
+                          ? "https://hanzishu.com/publish/follow.html"
+                          : "https://hanzishu.com/publish/follow-en.html",
+                      color: Colors.deepPurple,
+                    ),
 
                     getDiscoverTextLink(
                       "🏫 华州高中课堂",
@@ -383,8 +390,9 @@ class _LaunchPageState extends State<LaunchPage> {
 
   Widget getDiscoverTextLink(
       String title,
-      String url,
-      ) {
+      String url, {
+        Color? color,
+      }) {
     return InkWell(
       onTap: () {
         launchUrl(
@@ -395,9 +403,9 @@ class _LaunchPageState extends State<LaunchPage> {
       child: Text(
         title,
         style: TextStyle(
-          color: Colors.blueGrey[700],
+          color: color ?? Colors.blueGrey[700],
           fontSize: 14 * getSizeRatioWithLimit(),
-          fontWeight: FontWeight.w500,
+          fontWeight: FontWeight.w600,
         ),
       ),
     );

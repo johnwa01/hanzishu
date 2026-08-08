@@ -182,7 +182,7 @@ var theString_en_US = [
   Local(176, "ex: 房 -> 户 and 方 (instead of four Components)"),
   Local(177, "DO break up with Components positioned earlier as many strokes as possible."),
   Local(178, "ex: 夏 -> first Component has two strokes instead of one"),
-  Local(179, "Tip 3: The Lead Components and their keyboard pairings are visualized on the keyboard chart above."),
+  Local(179, "Tip 3: Type letter z first to get into Pinyin input mode."),
   Local(180, "Tap each Lead Component in the chart to see the Expanded Components associated to them."),
   Local(181, "During typing, select upper case letter 'Z' to show the Component-key pairings. Select upper case letter 'A' to 'Y' to show the Expanded Components. （only apply within this teaching course.)"),
   Local(182, "To type a Lead Component or its Expanded Component, simply type the corresponding keyboard key."),
@@ -729,4 +729,5 @@ var theString_en_US = [
   Local(719, "23 Groups"),
   Local(720, "Read and type Hanzi from this lesson."),
   Local(721, "Typing Practice"),
+  Local(722, "Weekly Typing with Wang Laoshi"),
 ];

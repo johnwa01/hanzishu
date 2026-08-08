@@ -210,6 +210,7 @@ class _InputZiHelpPageState extends State<InputZiHelpPage> {
           ),
           SizedBox(height: fontSize2),
 
+          /*
           Row(
               children: <Widget>[
                 Flexible(child: getOneKeyboardButton(1, 5)),
@@ -255,6 +256,7 @@ class _InputZiHelpPageState extends State<InputZiHelpPage> {
                 Flexible(child: getOneKeyboardButton(0, 0)),
               ]
           ),
+          */
           SizedBox(height: fontSize2),
           Container(
             //color: Colors.grey,
@@ -368,25 +370,26 @@ class _InputZiHelpPageState extends State<InputZiHelpPage> {
           ),
           SizedBox(height: fontSize2),
           Text(
-              getString(179)/*"Tip 3: The Lead Components and their keyboard pairings are visualized on the keyboard chart above."*/,
+              getString(179), // "Tip 3: Pinyin
+              //getString(179)/*"Tip 3: The Lead Components and their keyboard pairings are visualized on the keyboard chart above."*/,
               style: TextStyle(fontSize: fontSize2),
               textAlign: TextAlign.start
           ),
-          Text(
-              "  • " + getString(180)/*"Tap each Lead Component in the chart to see the Expanded Components associated to them."*/,
-              style: TextStyle(fontSize: fontSize2),
-              textAlign: TextAlign.start
-          ),
-          Text(
-              "  • " + getString(181)/*"During typing, select Shift+z to show the Component-key pairings. Select Shift+ any key (except z) to show the Expanded Components."*/,
-              style: TextStyle(fontSize: fontSize2),
-              textAlign: TextAlign.start
-          ),
-          Text(
-              "  • " + getString(182)/*"To type a Lead Component or its Expanded Component, simply type the corresponding keyboard key."*/,
-              style: TextStyle(fontSize: fontSize2),
-              textAlign: TextAlign.start
-          ),
+          //Text(
+          //    "  • " + getString(180)/*"Tap each Lead Component in the chart to see the Expanded Components associated to them."*/,
+          //    style: TextStyle(fontSize: fontSize2),
+          //    textAlign: TextAlign.start
+          //),
+          //Text(
+          //    "  • " + getString(181)/*"During typing, select Shift+z to show the Component-key pairings. Select Shift+ any key (except z) to show the Expanded Components."*/,
+          //    style: TextStyle(fontSize: fontSize2),
+          //    textAlign: TextAlign.start
+          //),
+          //Text(
+          //    "  • " + getString(182)/*"To type a Lead Component or its Expanded Component, simply type the corresponding keyboard key."*/,
+          //    style: TextStyle(fontSize: fontSize2),
+          //    textAlign: TextAlign.start
+          //),
           /*
           SizedBox(height: fontSize2),
           Text(
