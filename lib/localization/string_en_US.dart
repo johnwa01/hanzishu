@@ -4,7 +4,7 @@ import 'package:hanzishu/engine/localization.dart';
 // ignore: non_constant_identifier_names
 var theString_en_US = [
   Local(0, "Unknown"),
-  Local(1, "Block Hanzi"), //Puzzle Game, Literacy tree
+  Local(1, "Black Hanzi"), //Puzzle Game, Literacy tree
   Local(2, "Flashcards"),
   Local(3, "Word breakdown"),
   Local(4, "Conversation"),
@@ -323,12 +323,12 @@ var theString_en_US = [
   Local(316, "Horizontal Lines"),
   Local(317, "Right-Open Mouth"),
   Local(318, "Throw Away"),
-  Local(319, "T Shape"),
-  Local(320, "Ear"),
+  Local(319, "T-Shaped"),
+  Local(320, "P-shaped"),
   Local(321, "Triangle"),
   Local(322, "Three legs"),
   Local(323, "Left-Open Mouth"),
-  Local(324, "W Shape"),
+  Local(324, "Mountain"),
   Local(325, "Left & Right Legs"),
   Local(326, "Knife"),
   Local(327, "Up & Down Mouth"), //Up & down mouths
@@ -352,13 +352,13 @@ var theString_en_US = [
   Local(343, "Break"),
   Local(344, "Grass"),
   Local(345, "Top-Open Mouth"),
-  Local(346, "K Shape"),
+  Local(346, "Right-sided"),
   Local(347, "Divided Legs"),
   Local(348, "Bottom-Open Mouth"),
   Local(349, "Cliff"), // F
   Local(350, "Crossed Legs"),
   Local(351, "Four Mouths"),
-  Local(352, "Y Shape"),
+  Local(352, "Forked"),
   Local(353, "Human Legs"),
   Local(354, "You have completed this exercise! Please move on to the next one."),
   Local(355, "Congratulation! You have completed this pictographic typing course! You can redo it, do some 'Commonly used character typing exercises', use editor here, or download general purpose Hanzishu pictographic typing program."),
@@ -400,7 +400,7 @@ var theString_en_US = [
   Local(391, "WOW！"),
   Local(392, "You know all the Components now! Next let's do some exercises."),
   Local(393, "Practice more Components"),
-  Local(394, "Block Hanzi"), //"Hanzishu word puzzle", Literacy Tree
+  Local(394, "Black Hanzi"), //"Hanzishu word puzzle", Literacy Tree
   Local(395, "All 3,800 common Hanzi"),
   Local(396, "HSK Hanzi Study"),
   Local(397, "Up to "),
@@ -463,7 +463,7 @@ var theString_en_US = [
   Local(453, "Not show Hanzi"),
   Local(454, "Hanzi practice sheet"),
   Local(455, "HSK Hanzi"),
-  Local(456, "Block Hanzi"), // "Literacy tree/Learn or review Hanzi"
+  Local(456, "Black Hanzi"), // "Literacy tree/Learn or review Hanzi"
   Local(457, "HSK Result"),
   Local(458, "Total is "),
   Local(459, "All levels combined"),
@@ -655,7 +655,7 @@ var theString_en_US = [
   Local(645, "Let's Type!"),
   Local(646, "Start Practice"),
   Local(647, "Tutorial Complete"),
-  Local(648, "First-Hanzi Search"),
+  Local(648, "You can type Hanzi now!"),
   Local(649, "Find a Hanzi through its first Hanzi"),
   Local(650, "Open First-Hanzi Table"),
   Local(651, "Search Hanzi"),
@@ -677,7 +677,7 @@ var theString_en_US = [
   Local(667, "Choose the correct meaning"),
   Local(668, "Listen and choose the Hanzi"),
   Local(669, "See Hanzi and choose its sound"),
-  Local(670, "Block Hanzi"),
+  Local(670, "Black Hanzi"),
   Local(671, "Build and explore characters from components"),
   Local(672, "Choose the correct Hanzi"),
   Local(673, "Tap speakers to listen, then choose A, B, or C"),

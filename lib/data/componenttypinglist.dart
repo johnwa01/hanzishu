@@ -147,7 +147,7 @@ var theComponentInGroupList = [
 
 var theRandomComponentList = [
   ComponentInGroup(0, 0, 0, ""),  // note used. the whole components photo only
-  //ComponentInGroup(1, 0, 0, "T3"),  // group
+  ComponentInGroup(1, 0, 0, "T3"),  // group
   ComponentInGroup(1, 2, 4, ""),
   ComponentInGroup(2, 5, 1, ""),
   ComponentInGroup(3, 1, 5, ""),
@@ -155,18 +155,18 @@ var theRandomComponentList = [
   ComponentInGroup(5, 6, 1, ""),
   ComponentInGroup(6, 3, 4, ""),
   ComponentInGroup(7, 5, 3, ""),
-  //ComponentInGroup(9, 0, 0, "T4"),  // group
+  ComponentInGroup(9, 0, 0, "T4"),  // group
   ComponentInGroup(8, 3, 5, ""),
   ComponentInGroup(9, 5, 4, ""),
   ComponentInGroup(10, 1, 2, ""),
   ComponentInGroup(11, 5, 2, ""),
   ComponentInGroup(12, 6, 2, ""),
-  //ComponentInGroup(15, 0, 0, "T6"), // group
+  ComponentInGroup(15, 0, 0, "T6"), // group
   ComponentInGroup(13, 1, 3, ""),
   ComponentInGroup(14, 2, 3, ""),
   ComponentInGroup(15, 4, 2, ""),
   ComponentInGroup(16, 4, 4, ""),
-  //ComponentInGroup(21, 0, 0, "T5"), // group
+  ComponentInGroup(21, 0, 0, "T5"), // group
   ComponentInGroup(17, 1, 1, ""),
   ComponentInGroup(18, 3, 1, ""),
   ComponentInGroup(19, 2, 5, ""),
@@ -176,7 +176,7 @@ var theRandomComponentList = [
   ComponentInGroup(23, 3, 2, ""),
   ComponentInGroup(24, 4, 3, ""),
   ComponentInGroup(25, 2, 1, ""),
-  //ComponentInGroup(30, 0, 0, "GG6"),  // the whole components photo only
+  ComponentInGroup(30, 0, 0, "GG6"),  // the whole components photo only
 ];
 
 var theExpandedComponentList = [
@@ -333,9 +333,9 @@ var theZiForExpandedReviewExerciseList=[
   ////ZiWithComponentsAndStrokes("敌", [], "E43.png,E54.png", 0),
 //  ZiWithComponentsAndStrokes("帘", [], "E21.png,E61.png", 0),
 //  ZiWithComponentsAndStrokes("梨", [], "E62.png,E23.png", 0),
-  ZiWithComponentsAndStrokes("松林", [], "E62.png,E23.png", 0),   //
-  ZiWithComponentsAndStrokes("李连杰", [], "E62.png,E23.png", 0),   // not sure png purposes
-  ZiWithComponentsAndStrokes("科学技术", [], "", 0),
+  //ZiWithComponentsAndStrokes("松林", [], "E62.png,E23.png", 0),   //
+  //ZiWithComponentsAndStrokes("李连杰", [], "E62.png,E23.png", 0),   // not sure png purposes
+  //ZiWithComponentsAndStrokes("科学技术", [], "", 0),
 ];
 
 var theZiForExpandedGeneralExerciseList=[

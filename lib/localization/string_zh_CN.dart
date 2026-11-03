@@ -323,7 +323,7 @@ var theString_zh_CN = [
   Local(317, "右开口"),
   Local(318, "'撇'为首"),
   Local(319, "'T'形"),
-  Local(320, "单耳"),
+  Local(320, "'尸'形"),
   Local(321, "三角形"),
   Local(322, "三条腿"),
   Local(323, "左开口"),

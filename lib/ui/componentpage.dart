@@ -1470,7 +1470,7 @@ class _ComponentPageState extends State<ComponentPage> {
       imageWidth = 160.0 * getSizeRatioWithLimit();
       imageHeight = 120.0 * getSizeRatioWithLimit();
     }
-    if (questionType == QuestionType.ShowAttachedComponent) {
+    else if (questionType == QuestionType.ShowAttachedComponent) {
       imagePath = 'assets/typing/' + theShowAttachedComponentList[currentIndex].imageName;
       imageWidth = 160.0 * getSizeRatioWithLimit();
       imageHeight = 120.0 * getSizeRatioWithLimit();
@@ -1526,8 +1526,8 @@ class _ComponentPageState extends State<ComponentPage> {
         var componentInGroup = theRandomComponentList[currentIndex];
         var component = theComponentManager.getComponentByGroupAndIndex(componentInGroup.groupNumber, componentInGroup.indexInGroup);
         imageName = component.image;
-        imageWidth =150.0 * getSizeRatioWithLimit(); // 160
-        imageHeight = 150.0 * getSizeRatioWithLimit(); //160
+        imageWidth =200.0 * getSizeRatioWithLimit(); // 150
+        imageHeight = 200.0 * getSizeRatioWithLimit(); //150
       }
       imagePath = 'assets/typing/' + imageName;
     }
