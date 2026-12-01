@@ -345,6 +345,7 @@ class _LaunchPageState extends State<LaunchPage> {
                   spacing: 18 * getSizeRatioWithLimit(),
                   runSpacing: 6 * getSizeRatioWithLimit(),
                   children: [
+                    /*
                     getDiscoverTextLink(
                          "🎯 ${getString(722)}",
                       theDefaultLocale == "zh_CN"
@@ -352,6 +353,7 @@ class _LaunchPageState extends State<LaunchPage> {
                           : "https://hanzishu.com/publish/follow-en.html",
                       color: Colors.deepPurple,
                     ),
+                    */
 
                     getDiscoverTextLink(
                       "🏫 华州高中课堂",

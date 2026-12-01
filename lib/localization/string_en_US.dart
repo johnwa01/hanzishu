@@ -637,7 +637,7 @@ var theString_en_US = [
   Local(627, "Start Hanzi Decomposition"),
   Local(628, " out of "),
   Local(629, " correct!"),
-  Local(630, "Top-left to Bottom-right"),
+  Local(630, "Split from Top Left to Bottom Right"),
   Local(631, "Start Study"),
   Local(632, "Left/right structure: Left to Right"),
   Local(633, "Top/bottom structure: Top to Bottom"),

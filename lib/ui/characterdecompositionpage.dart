@@ -34,7 +34,8 @@ class CharacterDecompositionPage extends StatefulWidget {
 class _CharacterDecompositionPageState extends State<CharacterDecompositionPage> {
   int currentIndex = 0; // 0 is landing page; examples start at 1.
 
-  int get totalExamples => theCharacterDecompositionList.length - 1;
+  // Keep the landing entry (index 0), but omit the redundant final 好 example.
+  int get totalExamples => theCharacterDecompositionList.length - 2;
 
   double _ratioForWidth(double width) {
     double ratio = width / 900.0;
@@ -219,38 +220,38 @@ class _CharacterDecompositionPageState extends State<CharacterDecompositionPage>
         ),
       ),
       body: Container(
-    decoration: const BoxDecoration(
-    gradient: LinearGradient(
-      begin: Alignment.topCenter,
-      end: Alignment.bottomCenter,
-      colors: [
-        Color(0xFFF8F3FF), // lavender
-        Color(0xFFF4FAFF), // soft blue
-      ],
-    ),
-    ),
-    child: SafeArea(
-        child: LayoutBuilder(
-          builder: (BuildContext context, BoxConstraints constraints) {
-            final bool isNarrow = constraints.maxWidth < 520;
-            final double ratio = _ratioForWidth(constraints.maxWidth);
-            //final double maxContentWidth = isNarrow ? constraints.maxWidth : 640.0;
+        decoration: const BoxDecoration(
+          gradient: LinearGradient(
+            begin: Alignment.topCenter,
+            end: Alignment.bottomCenter,
+            colors: [
+              Color(0xFFF8F3FF), // lavender
+              Color(0xFFF4FAFF), // soft blue
+            ],
+          ),
+        ),
+        child: SafeArea(
+          child: LayoutBuilder(
+            builder: (BuildContext context, BoxConstraints constraints) {
+              final bool isNarrow = constraints.maxWidth < 520;
+              final double ratio = _ratioForWidth(constraints.maxWidth);
+              //final double maxContentWidth = isNarrow ? constraints.maxWidth : 640.0;
 
-            return Center(
-              child: SingleChildScrollView(
-                padding: EdgeInsets.symmetric(
-                  horizontal: isNarrow ? 18.0 : 32.0,
-                  vertical: 18.0,
+              return Center(
+                child: SingleChildScrollView(
+                  padding: EdgeInsets.symmetric(
+                    horizontal: isNarrow ? 18.0 : 32.0,
+                    vertical: 18.0,
+                  ),
+                  child: _isLandingPage
+                      ? _buildLandingPage(isNarrow, ratio)
+                      : _buildExamplePage(isNarrow, ratio),
                 ),
-                child: _isLandingPage
-                    ? _buildLandingPage(isNarrow, ratio)
-                    : _buildExamplePage(isNarrow, ratio),
-              ),
-            );
-          },
+              );
+            },
+          ),
         ),
       ),
-    ),
     );
   }
 
@@ -543,86 +544,48 @@ class _DecompositionHero extends StatelessWidget {
           ),
         ],
       ),
-      child: Stack(
-        clipBehavior: Clip.none,
-        children: <Widget>[
-          const Positioned.fill(child: _SoftGlow()),
-          Positioned(
-            top: isNarrow ? 14.0 : 12.0,
-            left: 0,
-            right: 0,
-            child: Text(
-              '程',
-              textAlign: TextAlign.center,
-              style: TextStyle(
-                fontSize: isNarrow ? 104.0 : 126.0,
-                fontWeight: FontWeight.w900,
-                color: const Color(0xFF102B4C),
-                shadows: const <Shadow>[
-                  Shadow(
-                    color: Color(0x33000000),
-                    blurRadius: 6.0,
-                    offset: Offset(3.0, 4.0),
-                  ),
-                  Shadow(
-                    color: Color(0x44FFD878),
-                    blurRadius: 24.0,
-                    offset: Offset(0, 0),
-                  ),
-                ],
-              ),
+      child: LayoutBuilder(
+        builder: (context, constraints) => FittedBox(
+          fit: BoxFit.contain,
+          child: SizedBox(
+            width: 450,
+            height: 460,
+            child: Stack(
+              clipBehavior: Clip.none,
+              children: <Widget>[
+                const Positioned.fill(child: _SoftGlow()),
+                const Positioned(
+                  left: 105, top: 25, width: 240, height: 170,
+                  child: CustomPaint(painter: _DecompositionOrderPainter()),
+                ),
+                Positioned.fill(
+                  child: CustomPaint(painter: _DottedPathPainter()),
+                ),
+                const Positioned(
+                  left: 46, top: 220,
+                  child: _ComponentBlock(label: '1', number: '1',
+                      color: Color(0xFF58D84D), rotate: -0.06),
+                ),
+                const Positioned(
+                  left: 180, top: 300,
+                  child: _ComponentBlock(label: '2', number: '2',
+                      color: Color(0xFFFFC928), rotate: 0.02),
+                ),
+                const Positioned(
+                  right: 46, bottom: 28,
+                  child: _ComponentBlock(label: '3', number: '3',
+                      color: Color(0xFF2196F3), rotate: 0.05),
+                ),
+                const Positioned(left: 48, top: 155,
+                    child: _Sparkle(color: Color(0xFFFFC928))),
+                const Positioned(right: 48, top: 195,
+                    child: _Sparkle(color: Color(0xFF28A8FF))),
+                const Positioned(right: 60, top: 110,
+                    child: _Sparkle(color: Color(0xFFFFC928), small: true)),
+              ],
             ),
           ),
-          CustomPaint(
-            size: Size(width, height),
-            painter: _DottedPathPainter(),
-          ),
-          Positioned(
-            left: isNarrow ? 30.0 : 46.0,
-            top: isNarrow ? 180.0 : 205.0,
-            child: const _ComponentBlock(
-              label: '禾',
-              number: '1',
-              color: Color(0xFF58D84D),
-              rotate: -0.06,
-            ),
-          ),
-          Positioned(
-            left: isNarrow ? 145.0 : 180.0,
-            top: isNarrow ? 265.0 : 295.0,
-            child: const _ComponentBlock(
-              label: '口',
-              number: '2',
-              color: Color(0xFFFFC928),
-              rotate: 0.02,
-            ),
-          ),
-          Positioned(
-            right: isNarrow ? 30.0 : 46.0,
-            bottom: isNarrow ? 26.0 : 32.0,
-            child: const _ComponentBlock(
-              label: '王',
-              number: '3',
-              color: Color(0xFF2196F3),
-              rotate: 0.05,
-            ),
-          ),
-          const Positioned(
-            left: 42.0,
-            top: 164.0,
-            child: _Sparkle(color: Color(0xFFFFC928)),
-          ),
-          const Positioned(
-            right: 56.0,
-            top: 194.0,
-            child: _Sparkle(color: Color(0xFF28A8FF)),
-          ),
-          const Positioned(
-            right: 86.0,
-            top: 126.0,
-            child: _Sparkle(color: Color(0xFFFFC928), small: true),
-          ),
-        ],
+        ),
       ),
     );
   }
@@ -669,21 +632,26 @@ class _CharacterExampleCard extends StatelessWidget {
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: <Widget>[
-          Text(
-            character,
-            textAlign: TextAlign.center,
-            style: TextStyle(
-              fontSize: isNarrow ? 118.0 : 142.0,
-              fontWeight: FontWeight.w900,
-              color: const Color(0xFF102B4C),
-              height: 1.0,
-              shadows: const <Shadow>[
-                Shadow(
-                  color: Color(0x22000000),
-                  blurRadius: 5.0,
-                  offset: Offset(2.0, 3.0),
-                ),
-              ],
+          CustomPaint(
+            foregroundPainter: _DecompositionGuidePainter(character),
+            child: Text(
+              character,
+              textAlign: TextAlign.center,
+              style: TextStyle(
+                fontSize: isNarrow ? 118.0 : 142.0,
+                fontWeight: character == '问'
+                    ? FontWeight.w700
+                    : FontWeight.w900,
+                color: const Color(0xFF102B4C),
+                height: 1.0,
+                shadows: const <Shadow>[
+                  Shadow(
+                    color: Color(0x22000000),
+                    blurRadius: 5.0,
+                    offset: Offset(2.0, 3.0),
+                  ),
+                ],
+              ),
             ),
           ),
           SizedBox(height: 12.0 * ratio),
@@ -720,6 +688,82 @@ class _CharacterExampleCard extends StatelessWidget {
   }
 }
 
+/// Visual split guides for the large example character only.
+class _DecompositionGuidePainter extends CustomPainter {
+  const _DecompositionGuidePainter(this.character);
+
+  final String character;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final Paint guide = Paint()
+      ..color = const Color(0xFFE53935)
+      ..strokeWidth = 2.0 * size.shortestSide / 142.0
+      ..strokeCap = StrokeCap.round
+      ..style = PaintingStyle.stroke;
+
+    // Positions are relative to the character's text box, not the card.
+    Offset point(double x, double y) =>
+        Offset(size.width * x, size.height * y);
+
+    void line(double x1, double y1, double x2, double y2) {
+      canvas.drawLine(point(x1, y1), point(x2, y2), guide);
+    }
+
+    switch (character) {
+      case '明':
+        canvas.drawPath(
+          Path()
+            ..moveTo(point(0.46, 0.04).dx, point(0.46, 0.04).dy)
+            ..lineTo(point(0.46, 0.70).dx, point(0.46, 0.70).dy)
+            ..quadraticBezierTo(
+              point(0.45, 0.83).dx, point(0.45, 0.83).dy,
+              point(0.24, 1.02).dx, point(0.24, 1.02).dy,
+            ),
+          guide,
+        );
+        break;
+      case '否':
+        line(0.04, 0.615, 0.96, 0.615);
+        break;
+      case '问':
+        canvas.drawOval(
+          Rect.fromCenter(
+            center: point(0.50, 0.61),
+            width: size.width * 0.55,
+            height: size.height * 0.56,
+          ),
+          guide,
+        );
+        break;
+      case '程':
+        canvas.drawPath(
+          Path()
+            ..moveTo(point(0.44, 0.04).dx, point(0.44, 0.04).dy)
+            ..lineTo(point(0.44, 0.72).dx, point(0.44, 0.72).dy)
+            ..quadraticBezierTo(
+              point(0.43, 0.84).dx, point(0.43, 0.84).dy,
+              point(0.33, 1.02).dx, point(0.33, 1.02).dy,
+            ),
+          guide,
+        );
+        line(0.44, 0.50, 0.96, 0.50);
+        break;
+      case '想':
+        line(0.04, 0.69, 0.96, 0.69);
+        line(0.485, 0.04, 0.485, 0.69);
+        break;
+      default:
+      // Keep 十 (and any other example) unchanged.
+        break;
+    }
+  }
+
+  @override
+  bool shouldRepaint(covariant _DecompositionGuidePainter oldDelegate) =>
+      oldDelegate.character != character;
+}
+
 class _ComponentLayout extends StatelessWidget {
   const _ComponentLayout({
     required this.character,
@@ -744,7 +788,25 @@ class _ComponentLayout extends StatelessWidget {
       );
     }
 
-    if (character == '程' || character == '想') {
+    if (character == '程') {
+      return Column(
+        mainAxisSize: MainAxisSize.min,
+        children: <Widget>[
+          _SmallComponentChip(label: components[0], number: 1, color: const Color(0xFF58D84D), ratio: ratio),
+          SizedBox(height: 14.0 * ratio),
+          Row(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: <Widget>[
+              _SmallComponentChip(label: components[1], number: 2, color: const Color(0xFFFFC928), ratio: ratio),
+              SizedBox(width: 14.0 * ratio),
+              _SmallComponentChip(label: components[2], number: 3, color: const Color(0xFF2196F3), ratio: ratio),
+            ],
+          ),
+        ],
+      );
+    }
+
+    if (character == '想') {
       return Column(
         mainAxisSize: MainAxisSize.min,
         children: <Widget>[
@@ -929,19 +991,11 @@ class _ComponentBlock extends StatelessWidget {
                 colors: <Color>[Colors.white.withOpacity(0.35), color],
               ),
             ),
-            child: Text(
-              label,
-              style: const TextStyle(
-                fontSize: 48.0,
-                fontWeight: FontWeight.w900,
-                color: Color(0xFF102B4C),
-                shadows: <Shadow>[
-                  Shadow(
-                    color: Color(0x33000000),
-                    blurRadius: 4.0,
-                    offset: Offset(2.0, 3.0),
-                  ),
-                ],
+            child: Container(
+              width: label == '1' ? 24.0 : 48.0,
+              height: label == '1' ? 60.0 : label == '2' ? 42.0 : 18.0,
+              decoration: BoxDecoration(
+                border: Border.all(color: const Color(0xFF102B4C), width: 3),
               ),
             ),
           ),
@@ -978,6 +1032,68 @@ class _ComponentBlock extends StatelessWidget {
       ),
     );
   }
+}
+
+// Abstract component order: left, upper-right, lower-right.
+class _DecompositionOrderPainter extends CustomPainter {
+  const _DecompositionOrderPainter();
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    canvas.save();
+    canvas.scale(size.width / 240, size.height / 170);
+    final fill = Paint();
+    final outline = Paint()
+      ..color = const Color(0xFF102B4C)
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 4
+      ..strokeJoin = StrokeJoin.round;
+    const left = Rect.fromLTRB(3, 3, 93, 167);
+    const upper = Rect.fromLTRB(93, 3, 237, 118);
+    const lower = Rect.fromLTRB(93, 118, 237, 167);
+    canvas.drawRect(left, fill..color = const Color(0xFFC9F0BB));
+    canvas.drawRect(upper, fill..color = const Color(0xFFFFE99A));
+    canvas.drawRect(lower, fill..color = const Color(0xFFAADFF5));
+    canvas.drawRect(const Rect.fromLTRB(3, 3, 237, 167), outline);
+    canvas.drawLine(const Offset(93, 3), const Offset(93, 167), outline);
+    canvas.drawLine(const Offset(93, 118), const Offset(237, 118), outline);
+
+    void number(String value, Offset center, double fontSize) {
+      final text = TextPainter(
+        text: TextSpan(text: value, style: TextStyle(
+            color: const Color(0xFF102B4C), fontSize: fontSize,
+            fontWeight: FontWeight.w900)),
+        textDirection: TextDirection.ltr,
+      )..layout();
+      text.paint(canvas, center - Offset(text.width / 2, text.height / 2));
+    }
+    number('1', const Offset(43, 89), 42);
+    number('2', const Offset(168, 57), 42);
+    number('3', const Offset(183, 143), 34);
+
+    final arrow = Path()
+      ..moveTo(42, 37)
+      ..cubicTo(92, 37, 89, 116, 141, 143);
+    final head = Path()
+      ..moveTo(124, 144)
+      ..lineTo(141, 143)
+      ..lineTo(132, 128);
+    final arrowPaint = Paint()
+      ..style = PaintingStyle.stroke
+      ..strokeCap = StrokeCap.round
+      ..strokeJoin = StrokeJoin.round
+      ..color = Colors.white
+      ..strokeWidth = 9;
+    canvas.drawPath(arrow, arrowPaint);
+    canvas.drawPath(head, arrowPaint);
+    arrowPaint..color = const Color(0xFF6F35E8)..strokeWidth = 5;
+    canvas.drawPath(arrow, arrowPaint);
+    canvas.drawPath(head, arrowPaint);
+    canvas.restore();
+  }
+
+  @override
+  bool shouldRepaint(covariant _DecompositionOrderPainter oldDelegate) => false;
 }
 
 class _DottedPathPainter extends CustomPainter {
