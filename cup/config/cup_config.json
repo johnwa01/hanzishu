@@ -1,0 +1,74 @@
+{
+  "currentYear": 2027,
+  "edition": 3,
+  "pastYears": [
+    2026,
+    2025
+  ],
+  "preliminaryOpen": false,
+  "championshipOpen": false,
+  "preliminaryCompleted": false,
+  "championshipCompleted": false,
+  "links": {
+    "announcement": {
+      "en": "",
+      "zh": ""
+    },
+    "notices": {
+      "en": "",
+      "zh": ""
+    },
+    "guide": {
+      "en": "",
+      "zh": ""
+    },
+    "registration": {
+      "en": "",
+      "zh": ""
+    },
+    "learnPinyin": {
+      "en": "",
+      "zh": ""
+    },
+    "learnShape": {
+      "en": "",
+      "zh": ""
+    },
+    "practice": {
+      "en": "",
+      "zh": ""
+    },
+    "preliminary": {
+      "en": "",
+      "zh": ""
+    },
+    "championship": {
+      "en": "",
+      "zh": ""
+    },
+    "preliminaryReport": {
+      "en": "",
+      "zh": ""
+    },
+    "championshipReport": {
+      "en": "",
+      "zh": ""
+    },
+    "archive2025Announcement": {
+      "en": "",
+      "zh": ""
+    },
+    "archive2025Report": {
+      "en": "",
+      "zh": ""
+    },
+    "archive2026Announcement": {
+      "en": "",
+      "zh": ""
+    },
+    "archive2026Report": {
+      "en": "",
+      "zh": ""
+    }
+  }
+}
