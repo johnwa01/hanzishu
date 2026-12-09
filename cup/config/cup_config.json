@@ -5,10 +5,6 @@
     2026,
     2025
   ],
-  "preliminaryOpen": false,
-  "championshipOpen": false,
-  "preliminaryCompleted": false,
-  "championshipCompleted": false,
   "links": {
     "announcement": {
       "en": "",
@@ -38,22 +34,6 @@
       "en": "",
       "zh": ""
     },
-    "preliminary": {
-      "en": "",
-      "zh": ""
-    },
-    "championship": {
-      "en": "",
-      "zh": ""
-    },
-    "preliminaryReport": {
-      "en": "",
-      "zh": ""
-    },
-    "championshipReport": {
-      "en": "",
-      "zh": ""
-    },
     "archive2025Announcement": {
       "en": "",
       "zh": ""
@@ -69,6 +49,17 @@
     "archive2026Report": {
       "en": "",
       "zh": ""
+    },
+    "competition": {
+      "en": "",
+      "zh": ""
+    },
+    "competitionReport": {
+      "en": "",
+      "zh": ""
     }
-  }
+  },
+  "schoolListPreview": true,
+  "competitionOpen": false,
+  "competitionCompleted": false
 }

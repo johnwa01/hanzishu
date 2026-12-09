@@ -3,7 +3,7 @@ import 'package:hanzishu/engine/localization.dart';
 // NOTE: never change or remove an existing entry here. Just create a new one.
 var theString_zh_CN = [
   Local(0, "未知"),
-  Local(1, "乐字搭"),  //拼字游戏
+  Local(1, "识字树"),  //拼字游戏： 乐字搭
   Local(2, "字卡"),
   Local(3, "汉字分解"),
   Local(4, "对话"),
@@ -673,7 +673,7 @@ var theString_zh_CN = [
   Local(667, "选择正确的含义"),
   Local(668, "听读音，选择汉字"),
   Local(669, "看汉字，选择读音"),
-  Local(670, "乐字搭"),
+  Local(670, "识字树"),//乐字搭
   Local(671, "用部件搭建并探索汉字"),
   Local(672, "选择正确的汉字"),
   Local(673, "点击喇叭听读音，然后选择 A、B 或 C"),

@@ -4,7 +4,7 @@ import 'package:hanzishu/engine/localization.dart';
 // ignore: non_constant_identifier_names
 var theString_en_US = [
   Local(0, "Unknown"),
-  Local(1, "Black Hanzi"), //Puzzle Game, Literacy tree
+  Local(1, "Hanzi Learning Tree"), //Puzzle Game, Literacy tree
   Local(2, "Flashcards"),
   Local(3, "Word breakdown"),
   Local(4, "Conversation"),
@@ -677,7 +677,7 @@ var theString_en_US = [
   Local(667, "Choose the correct meaning"),
   Local(668, "Listen and choose the Hanzi"),
   Local(669, "See Hanzi and choose its sound"),
-  Local(670, "Black Hanzi"),
+  Local(670, "Hanzi Learning Tree"),
   Local(671, "Build and explore characters from components"),
   Local(672, "Choose the correct Hanzi"),
   Local(673, "Tap speakers to listen, then choose A, B, or C"),

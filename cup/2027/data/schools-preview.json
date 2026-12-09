@@ -1,0 +1,194 @@
+[
+  {
+    "id": "S001",
+    "name": "双快",
+    "country": "加拿大",
+    "coordinator": "罗阳富"
+  },
+  {
+    "id": "S004",
+    "name": "Tyee Middle School",
+    "country": "美国",
+    "coordinator": "孙荣芬"
+  },
+  {
+    "id": "S003",
+    "name": "Skyline High School",
+    "country": "美国",
+    "coordinator": "江凌欧"
+  },
+  {
+    "id": "S005",
+    "name": "Odle Middle School",
+    "country": "美国",
+    "coordinator": "万静然"
+  },
+  {
+    "id": "S006",
+    "name": "华东理工大学",
+    "country": "中国",
+    "coordinator": "于涛"
+  },
+  {
+    "id": "S007",
+    "name": "贵州贞丰三小",
+    "country": "中国",
+    "coordinator": "罗阳勇"
+  },
+  {
+    "id": "S008",
+    "name": "University of Tulsa",
+    "country": "美国",
+    "coordinator": "张新颖"
+  },
+  {
+    "id": "S009",
+    "name": "菲律宾侨中学院总校",
+    "country": "菲律宾",
+    "coordinator": "郭春峰"
+  },
+  {
+    "id": "S010",
+    "name": "山东成武县郜城第四实验小学",
+    "country": "中国",
+    "coordinator": "马葳"
+  },
+  {
+    "id": "S011",
+    "name": "Somerset Academy",
+    "country": "加拿大",
+    "coordinator": "翟乃刚"
+  },
+  {
+    "id": "S012",
+    "name": "西北中文学校",
+    "country": "美国",
+    "coordinator": "刘美玲"
+  },
+  {
+    "id": "S013",
+    "name": "育才中文学校",
+    "country": "美国",
+    "coordinator": "黄俐娜"
+  },
+  {
+    "id": "S014",
+    "name": "文心书院",
+    "country": "新加坡",
+    "coordinator": "朱海滨"
+  },
+  {
+    "id": "S016",
+    "name": "标准中文学校",
+    "country": "澳大利亚",
+    "coordinator": "张晓蕙"
+  },
+  {
+    "id": "S017",
+    "name": "Boston",
+    "country": "美国",
+    "coordinator": "赵Caixiang"
+  },
+  {
+    "id": "S018",
+    "name": "小果园Atlanta",
+    "country": "美国",
+    "coordinator": "Zheng Pu"
+  },
+  {
+    "id": "S019",
+    "name": "同乐中文学校",
+    "country": "美国",
+    "coordinator": "碧涛"
+  },
+  {
+    "id": "S020",
+    "name": "德智国际语言学校",
+    "country": "意大利",
+    "coordinator": "王校长"
+  },
+  {
+    "id": "S021",
+    "name": "丰港培华华中（SMJK PEI HWA）",
+    "country": "马来西亚",
+    "coordinator": "刘馨霞"
+  },
+  {
+    "id": "S023",
+    "name": "The Shipley School",
+    "country": "美国",
+    "coordinator": "Shujing 丁"
+  },
+  {
+    "id": "S033",
+    "name": "Chang Cheng Chinese School",
+    "country": "美国",
+    "coordinator": "Joanne Wang"
+  },
+  {
+    "id": "S034",
+    "name": "Folsom Chinese School",
+    "country": "美国",
+    "coordinator": "Joanne Wang"
+  },
+  {
+    "id": "S035",
+    "name": "爱尔兰利中中爱文笔中心",
+    "country": "爱尔兰",
+    "coordinator": "娄风泉"
+  },
+  {
+    "id": "S036",
+    "name": "中山大学",
+    "country": "中国",
+    "coordinator": "张瑞朋"
+  },
+  {
+    "id": "S037",
+    "name": "Black River Middle School",
+    "country": "美国",
+    "coordinator": "王海平"
+  },
+  {
+    "id": "S038",
+    "name": "华夏中文学校桥水分校",
+    "country": "美国",
+    "coordinator": "王海平"
+  },
+  {
+    "id": "S039",
+    "name": "良爱补习中心",
+    "country": "印度尼西亚",
+    "coordinator": "梁爱珊"
+  },
+  {
+    "id": "S040",
+    "name": "青岛城市学院",
+    "country": "中国",
+    "coordinator": "王婉清"
+  },
+  {
+    "id": "S041",
+    "name": "新东方学苑",
+    "country": "美国",
+    "coordinator": "Jessie"
+  },
+  {
+    "id": "S042",
+    "name": "菲律宾侨中学院分校",
+    "country": "菲律宾",
+    "coordinator": "郭春峰"
+  },
+  {
+    "id": "S043",
+    "name": "丹辘省新民中学暨附属小学",
+    "country": "菲律宾",
+    "coordinator": "郭春峰"
+  },
+  {
+    "id": "S044",
+    "name": "丹辘省新民中学",
+    "country": "菲律宾",
+    "coordinator": "郭春峰"
+  }
+]

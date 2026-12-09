@@ -16,7 +16,7 @@
 .profile-media img{min-height:0;min-width:0}
 
 /* Competition information and organization pages, v1.0 */
-.info-nav{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px}.info-nav a{background:white;border:1px solid var(--line);border-radius:8px;padding:8px 12px;text-decoration:none;font-weight:600}.info-section{background:white;border:1px solid var(--line);border-radius:14px;padding:28px;margin:20px 0;scroll-margin-top:20px}.info-section h2{color:var(--green);margin-bottom:16px}.info-section h3{font-size:17px;margin:20px 0 8px}.info-section p{max-width:none;margin:10px 0}.info-section ul{padding-left:23px;margin:10px 0;color:var(--muted)}.info-section li{margin:7px 0}.group-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}.group-grid span{background:#e8f0e9;border-radius:8px;padding:12px;text-align:center;font-weight:650;color:var(--green)}.table-scroll{overflow-x:auto}.info-table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0}.info-table th,.info-table td{text-align:left;border-bottom:1px solid var(--line);padding:12px;vertical-align:top}.info-table th{background:#e8f0e9;color:var(--green)}.info-table td:last-child{min-width:110px}.prize-total{font-size:23px;font-weight:750;color:var(--green)}.about-links{grid-template-columns:repeat(2,minmax(0,1fr))}.committee-reps{max-width:960px;display:grid;gap:10px;margin-top:18px}.committee-entry{background:white;border:1px solid var(--line);border-radius:10px;padding:18px 25px}.committee-entry p{color:var(--dark);font-weight:600;max-width:none}@media(max-width:650px){.info-section{padding:18px}.group-grid{grid-template-columns:repeat(2,1fr)}.about-links{grid-template-columns:1fr}.info-table th,.info-table td{padding:9px}.info-table{font-size:14px}}
+.info-nav{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px}.info-nav a{background:white;border:1px solid var(--line);border-radius:8px;padding:8px 12px;text-decoration:none;font-weight:600}.info-section{background:white;border:1px solid var(--line);border-radius:14px;padding:28px;margin:20px 0;scroll-margin-top:20px}.info-section h2{color:var(--green);margin-bottom:16px}.info-section h3{font-size:17px;margin:20px 0 8px}.info-section p{max-width:none;margin:10px 0}.info-section ul{padding-left:23px;margin:10px 0;color:var(--muted)}.info-section li{margin:7px 0}.group-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}.group-grid span{background:#e8f0e9;border-radius:8px;padding:12px;text-align:center;font-weight:650;color:var(--green)}.table-scroll{overflow-x:auto}.info-table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0}.info-table th,.info-table td{text-align:left;border-bottom:1px solid var(--line);padding:12px;vertical-align:top}.info-table th{background:#e8f0e9;color:var(--green)}.info-table td:last-child{min-width:110px}.prize-total{font-size:23px;font-weight:750;color:var(--green)}.about-links{grid-template-columns:repeat(3,minmax(0,1fr))}.committee-reps{max-width:960px;display:grid;gap:10px;margin-top:18px}.committee-entry{background:white;border:1px solid var(--line);border-radius:10px;padding:18px 25px}.committee-entry p{color:var(--dark);font-weight:600;max-width:none}@media(max-width:650px){.info-section{padding:18px}.group-grid{grid-template-columns:repeat(2,1fr)}.about-links{grid-template-columns:1fr}.info-table th,.info-table td{padding:9px}.info-table{font-size:14px}}
 
 /* 2027 home: formal competition masthead, with responsive typographic artwork. */
 .cup-hero{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);align-items:center;gap:28px;min-height:420px;padding:48px;background:linear-gradient(120deg,#133b2a 0%,#20543b 65%,#31654a 100%);border:1px solid #254f39;border-radius:20px;color:white;box-shadow:0 14px 32px #173d2920}.cup-hero-copy{position:relative;z-index:2}.cup-hero h1,.cup-hero p,.cup-hero .eyebrow,.cup-hero .hero-actions{max-width:100%}.cup-hero .eyebrow{color:#edcd88;letter-spacing:2px;font-size:15px}.cup-hero .hero-celebrate{color:#edcd88;margin-top:10px;font-size:16px}.cup-hero h1{font-size:clamp(32px,4vw,50px);line-height:1.2;letter-spacing:-.8px;margin:16px 0 20px;color:#fff}.cup-hero .hero-tagline{color:#e1eee4;font-size:18px}.hero-registration{display:flex;gap:9px;align-items:center;margin-top:24px;font-size:15px;color:#f5e3b9;font-weight:650}.hero-dot{width:8px;height:8px;border-radius:50%;background:#edcd88;flex-shrink:0}.cup-hero .hero-actions{margin-top:18px;gap:12px}.cup-hero .primary{background:#edcd88;border-color:#edcd88;color:#173b29}.cup-hero .secondary{background:transparent;color:#fff;border-color:#9cb9a5}.cup-hero .primary:hover{background:#ffe3a7}.cup-hero .secondary:hover{background:#ffffff18}.cup-hero-art{position:relative;display:grid;justify-items:center;align-content:center;min-height:320px;isolation:isolate}.hero-orbit{position:absolute;width:100%;max-width:340px;aspect-ratio:1;border:1px solid #dfc08050;border-radius:50%;top:50%;left:50%;transform:translate(-50%,-50%);z-index:-1}.orbit-inner{width:86%;border-style:dashed}.hero-year{color:#f1d396;font-size:clamp(48px,7vw,86px);font-weight:750;line-height:1.1;letter-spacing:2px}.hero-keys{display:flex;gap:12px;margin:16px 0}.hero-keys span{display:grid;place-items:center;width:clamp(70px,9vw,105px);aspect-ratio:1;background:#f8f4e8;color:#20543b;border:1px solid #fff;border-bottom:6px solid #c9b685;border-radius:13px;font-size:clamp(44px,6vw,70px);font-weight:700;box-shadow:0 9px 16px #0b281c55}.hero-keys span+span{background:#edcd88;border-color:#edcd88;border-bottom-color:#a98340}.hero-art-caption{font-size:13px;letter-spacing:4px;color:#e1eee4;font-weight:600}.registration-open{color:var(--green);font-weight:700;font-size:19px}.navrow nav{column-gap:clamp(10px,1.2vw,18px)}.navrow nav a{font-size:16px}@media(max-width:800px){.cup-hero{grid-template-columns:1fr;padding:30px;gap:12px}.cup-hero-art{min-height:235px}.hero-orbit{max-width:225px}.hero-year{font-size:54px}.hero-keys span{width:76px;font-size:46px}}@media(max-width:650px){.cup-hero{padding:25px 20px}.cup-hero h1{font-size:32px}.cup-hero .hero-tagline{font-size:16px}.cup-hero-art{min-height:215px}.hero-orbit{max-width:210px}.cup-hero .hero-actions a{font-size:14px;padding:10px 13px}}
@@ -26,3 +26,99 @@
 
 /* v1.6: open, light green home hero, with no card border or shadow. */
 body[data-page="index"]{background:#dbe9dc}body[data-page="index"] .content{padding-top:30px;padding-bottom:48px}.cup-hero{background:transparent;border:0;border-radius:0;box-shadow:none;color:#204c35;padding:58px 24px;overflow:visible}.cup-hero::before,.cup-hero::after{display:none}.cup-hero .hero-celebrate{color:#285b40;font-size:26px;font-weight:700;letter-spacing:2px;margin:0 auto}.cup-hero h1{color:#204c35}.cup-hero .hero-slogan{color:#896220;margin:28px auto 32px}.hero-registration{color:#285b40}.hero-dot{background:#285b40}.cup-hero .primary{background:#285b40;border-color:#285b40;color:white}.cup-hero .primary:hover{background:#204c35}.cup-hero .secondary{background:transparent;border-color:#285b40;color:#285b40}.cup-hero .secondary:hover{background:#cbdccc}@media(max-width:650px){.cup-hero{padding:35px 4px}.cup-hero .hero-celebrate{font-size:22px}}
+
+/* Shared header: original Hanzishu logo and localized main-site label. */
+.main-site{align-items:center}.main-logo{display:block;height:36px;width:auto;object-fit:contain}@media(max-width:650px){.main-logo{height:32px}}
+
+/* v2.1: shared lightweight section icons; translated labels remain intact. */
+.icon-heading{display:flex;align-items:center;gap:10px}.icon-heading>svg{flex:none;color:var(--green)}.card-icon>svg{display:block;flex:none}
+
+/* Organizers only: accommodate horizontal banners and round logos equally. */
+.organizer-list .profile-row{grid-template-columns:minmax(0,300px) minmax(0,1fr);align-items:center;gap:28px}
+.organizer-list .organization-logo{aspect-ratio:auto;min-height:112px;background:white;border:0;border-radius:0;overflow:visible;padding:4px}
+.organizer-list .organization-logo img{display:block;width:auto;height:auto;max-width:100%;max-height:126px;object-fit:contain}
+@media(max-width:760px){.organizer-list .profile-row{grid-template-columns:minmax(0,1fr);gap:16px}.organizer-list .organization-logo{min-height:0;max-width:320px;width:100%;justify-self:center}.organizer-list .organization-logo img{max-height:112px}}
+
+/* Committee: portraits and institution logos use distinct visual treatments. */
+.committee-section{max-width:960px;margin:0 0 30px}.committee-section-title{margin:0 0 14px;color:var(--dark)}
+.committee-leaders .profile-row,.committee-representatives .profile-row{align-items:center}
+.committee-portrait{aspect-ratio:1;border-radius:50%;border:0;background:#fff;overflow:hidden}
+.committee-portrait img{display:block;width:100%;height:100%;object-fit:cover}
+.committee-representatives .profile-row{grid-template-columns:minmax(0,210px) minmax(0,1fr);padding:18px 25px;gap:24px}
+.committee-representatives .organization-logo{aspect-ratio:auto;min-height:72px;background:white;border:0;border-radius:0;padding:3px;overflow:visible}
+.committee-representatives .organization-logo img{display:block;width:auto;height:auto;max-width:100%;max-height:88px;object-fit:contain}
+@media(max-width:650px){.committee-representatives .profile-row{grid-template-columns:minmax(0,100px) minmax(0,1fr);padding:16px;gap:14px}.committee-representatives .organization-logo{min-height:48px}.committee-representatives .organization-logo img{max-height:74px}}
+
+/* Unified committee member list */
+.committee-list .profile-row{align-items:center}
+.committee-list .organization-logo{aspect-ratio:1;background:white;border:0;border-radius:0;padding:3px}
+.committee-list .organization-logo img{display:block;width:100%;height:100%;object-fit:contain}
+
+/* Advisors: match the committee portrait layout. */
+.advisor-list .profile-row{align-items:center}
+.advisor-list .profile-media:not(:has(img)){background:#e8f0e9}
+
+/* Keep the full source portrait visible within the circular frame. */
+.advisor-portrait-full img{box-sizing:border-box;padding:0;object-fit:cover;object-position:center 0%}
+
+/* Registration directory */
+.school-directory{scroll-margin-top:24px}.school-directory>p{margin-bottom:14px}.school-preview{background:#fff7e6;color:#79551c;padding:12px 16px;border-radius:8px;margin:0 0 14px;max-width:none}.school-summary{font-size:14px;color:var(--green);font-weight:650;margin:0 0 18px}.school-region{margin:0 0 22px}.school-region h3{font-size:18px;color:var(--green);margin:0 0 8px;padding:9px 13px;background:#e8f0e9;border-radius:7px}.school-country{border:1px solid var(--line);border-radius:8px;background:#fff;margin:7px 0;overflow:hidden}.school-country summary{display:flex;align-items:center;gap:10px;cursor:pointer;padding:12px 15px;font-weight:650;list-style:none}.school-country summary::-webkit-details-marker{display:none}.school-country summary::after{content:'';width:8px;height:8px;border-right:2px solid var(--green);border-bottom:2px solid var(--green);transform:rotate(45deg);margin-left:4px;margin-top:-4px}.school-country[open] summary::after{transform:rotate(225deg);margin-top:4px}.school-count{margin-left:auto;font-size:13px;color:var(--muted);font-weight:400;white-space:nowrap}.school-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px}.school-table th,.school-table td{padding:10px 15px;text-align:left;border-top:1px solid var(--line);overflow-wrap:anywhere;vertical-align:top}.school-table th{background:#f5f8f4;color:var(--green);font-size:13px}.school-table th:first-child{width:65%}.school-error{color:#79551c}.school-empty{padding:12px 0}
+
+/* About: four equal cards on desktop. */
+.cards.about-links{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:900px){.cards.about-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.cards.about-links{grid-template-columns:1fr}}
+
+/* Sponsors: logo-first wall, with no individual card containers. */
+.sponsor-wall{background:#fff;padding:28px clamp(12px,3vw,42px) 22px;border-radius:12px}
+.sponsor-tier{--tier-color:var(--green);margin:0;padding:22px 0 26px}
+.sponsor-tier+.sponsor-tier{border-top:1px solid var(--line)}
+.sponsor-tier>h2{text-align:center;color:var(--tier-color);margin:0 0 20px;font-size:21px}
+.sponsor-gold{--tier-color:#8b641f}.sponsor-silver{--tier-color:#596975}.sponsor-bronze{--tier-color:#8c593c}
+.sponsor-grid{display:grid;gap:clamp(12px,3vw,40px);max-width:1040px;margin:auto;grid-template-columns:repeat(var(--slots),minmax(0,1fr));align-items:start}
+.sponsor-titleTier{padding-top:0}.sponsor-titleTier .sponsor-grid{--slots:1;max-width:480px;--logo-height:155px;--logo-width:220px}
+.sponsor-gold .sponsor-grid{--slots:2;max-width:740px;--logo-height:126px;--logo-width:320px}
+.sponsor-silver .sponsor-grid{--slots:3;max-width:940px;--logo-height:98px;--logo-width:275px}
+.sponsor-bronze .sponsor-grid{--slots:4;--logo-height:78px;--logo-width:210px}
+.sponsor-item{display:flex;flex-direction:column;align-items:center;text-align:center;gap:5px;min-width:0;padding:0 4px;background:none;border:0;box-shadow:none}
+.sponsor-logo{width:100%;max-width:var(--logo-width);height:var(--logo-height);display:grid;place-items:center;color:var(--tier-color);margin-bottom:5px}
+.sponsor-logo img{display:block;width:100%;height:100%;object-fit:contain}
+.sponsor-item h3{font-size:14px;font-weight:550;line-height:1.4;margin:0;overflow-wrap:anywhere;max-width:32ch}
+.sponsor-titleTier .sponsor-item h3{font-size:17px;font-weight:650}
+.sponsor-placeholder .sponsor-logo{color:#a5b2a7}.sponsor-placeholder .sponsor-logo svg{width:auto;height:70%;max-width:75%;max-height:90px}
+.sponsor-placeholder h3{font-weight:400;color:var(--muted);font-size:13px}
+.sponsor-status{font-size:12px;color:#79551c;font-weight:600}.sponsor-previous,.sponsor-website{font-size:12px}.sponsor-previous{color:var(--muted)}
+.sponsor-invite{max-width:850px;margin:36px auto 0;padding:20px 0;border-top:1px solid var(--line);background:none;text-align:center}.sponsor-invite>p{margin:0 auto 14px}.sponsor-invite h2{color:var(--green)}
+@media(max-width:760px){.sponsor-bronze .sponsor-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sponsor-silver .sponsor-grid{gap:12px;--logo-height:76px}.sponsor-gold .sponsor-grid{--logo-height:100px}}
+@media(max-width:480px){.sponsor-wall{padding:20px 10px}.sponsor-silver .sponsor-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sponsor-silver .sponsor-item:last-child{grid-column:1/-1;max-width:50%;width:100%;justify-self:center}.sponsor-titleTier .sponsor-grid{--logo-height:130px}.sponsor-gold .sponsor-grid{--logo-height:83px}.sponsor-item h3{font-size:12px}.sponsor-tier>h2{font-size:19px}}
+
+/* v3.7: constrain all sponsor logos inside their allocated space. */
+.sponsor-titleTier .sponsor-grid{--logo-height:105px;--logo-width:150px}
+.sponsor-logo{display:flex;align-items:center;justify-content:center;flex:none;min-height:0;min-width:0;overflow:hidden}
+.sponsor-logo img{display:block;width:auto;height:auto;max-width:100%;max-height:100%;min-width:0;min-height:0;flex:none;object-fit:contain}
+.sponsor-logo svg{flex:none}
+.organizer-status{font-size:13px;font-weight:600;color:#79551c;line-height:1.4}
+@media(max-width:480px){.sponsor-titleTier .sponsor-grid{--logo-height:90px;--logo-width:130px}}
+
+.organizers-pending{margin:0 0 16px;color:#826124;font-weight:600}
+
+/* v4.1: five competition divisions, direct entry and results. */
+.group-grid.five-groups{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.five-groups span:nth-child(4),.five-groups span:nth-child(5){line-height:1.4}
+.college-definitions{display:grid;gap:0;margin-top:14px}
+.college-definitions p{margin:6px 0!important}.college-definitions strong{color:var(--dark)}
+.home-dates{color:var(--green);font-weight:600;margin:12px auto 0;text-align:center;max-width:100%!important}
+.registration-dates{margin-top:8px}.direct-entry{margin-top:18px}.direct-entry .direct-status{font-size:17px;color:var(--muted)}
+@media(max-width:650px){.group-grid.five-groups{grid-template-columns:repeat(2,minmax(0,1fr))}.five-groups span:last-child{grid-column:1/-1}}
+
+/* v4.2: show all five groups with three school divisions and two college divisions. */
+.group-grid.five-groups{grid-template-columns:repeat(6,minmax(0,1fr))}
+.five-groups>span{grid-column:span 2;min-width:0;overflow-wrap:anywhere}
+.five-groups>span:nth-child(n+4){grid-column:span 3}
+@media(max-width:650px){.group-grid.five-groups{grid-template-columns:1fr}.five-groups>span,.five-groups>span:nth-child(n+4){grid-column:auto}}
+
+/* v4.4 — bilingual learning guide; original screenshots remain uncropped. */
+.learn-page .pagehead{max-width:960px}.learn-page .pagehead h1{font-size:clamp(28px,3.5vw,42px);margin-bottom:20px}.learn-guide{max-width:900px}.learn-section{border-top:1px solid var(--line);padding-top:24px;margin-top:28px}.learn-section h2{color:var(--green);font-size:clamp(20px,2.5vw,25px);margin-bottom:12px;line-height:1.4}.learn-section h3{font-size:17px;margin:20px 0 8px;color:var(--dark)}.learn-section p{max-width:none;margin:8px 0 14px}.learn-section ul{padding-left:24px;color:var(--muted);margin:12px 0 20px}.learn-section li{margin:8px 0}.learn-figure{margin:18px auto 24px;max-width:700px;text-align:center}.learn-figure a{display:block}.learn-figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px}.learn-figure figcaption{font-size:13px;color:var(--muted);margin-top:6px}.learn-figure.learn-keyboard{max-width:658px}.learn-important{border-left:3px solid var(--green);padding:4px 14px;background:#e8f0e9;margin:18px 0}.learn-important p{color:var(--dark);margin:8px 0}.learn-codes{max-width:680px}.learn-codes code{font-size:15px}.learn-codes td:last-child{min-width:0}@media(max-width:650px){.learn-section{padding-top:18px;margin-top:22px}.learn-figure{margin:12px 0 20px}.learn-section h3{font-size:16px}.learn-codes{font-size:13px}}
+
+/* v4.5: match the learning screenshots to the selected language. */
+html:not([lang^="zh"]) .learn-image-zh,html[lang^="zh"] .learn-image-en{display:none}

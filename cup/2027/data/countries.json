@@ -1,0 +1,1496 @@
+[
+  {
+    "code": "AD",
+    "name": "Andorra",
+    "nameCN": "安道尔",
+    "continent": "Europe"
+  },
+  {
+    "code": "AE",
+    "name": "United Arab Emirates",
+    "nameCN": "阿拉伯联合酋长国",
+    "continent": "Asia"
+  },
+  {
+    "code": "AF",
+    "name": "Afghanistan",
+    "nameCN": "阿富汗",
+    "continent": "Asia"
+  },
+  {
+    "code": "AG",
+    "name": "Antigua & Barbuda",
+    "nameCN": "安提瓜和巴布达",
+    "continent": "North America"
+  },
+  {
+    "code": "AI",
+    "name": "Anguilla",
+    "nameCN": "安圭拉",
+    "continent": "North America"
+  },
+  {
+    "code": "AL",
+    "name": "Albania",
+    "nameCN": "阿尔巴尼亚",
+    "continent": "Europe"
+  },
+  {
+    "code": "AM",
+    "name": "Armenia",
+    "nameCN": "亚美尼亚",
+    "continent": "Asia"
+  },
+  {
+    "code": "AO",
+    "name": "Angola",
+    "nameCN": "安哥拉",
+    "continent": "Africa"
+  },
+  {
+    "code": "AQ",
+    "name": "Antarctica",
+    "nameCN": "南极洲",
+    "continent": "Antarctica"
+  },
+  {
+    "code": "AR",
+    "name": "Argentina",
+    "nameCN": "阿根廷",
+    "continent": "South America"
+  },
+  {
+    "code": "AS",
+    "name": "American Samoa",
+    "nameCN": "美属萨摩亚",
+    "continent": "Oceania"
+  },
+  {
+    "code": "AT",
+    "name": "Austria",
+    "nameCN": "奥地利",
+    "continent": "Europe"
+  },
+  {
+    "code": "AU",
+    "name": "Australia",
+    "nameCN": "澳大利亚",
+    "continent": "Oceania"
+  },
+  {
+    "code": "AW",
+    "name": "Aruba",
+    "nameCN": "阿鲁巴",
+    "continent": "North America"
+  },
+  {
+    "code": "AX",
+    "name": "Åland Islands",
+    "nameCN": "奥兰群岛",
+    "continent": "Europe"
+  },
+  {
+    "code": "AZ",
+    "name": "Azerbaijan",
+    "nameCN": "阿塞拜疆",
+    "continent": "Asia"
+  },
+  {
+    "code": "BA",
+    "name": "Bosnia & Herzegovina",
+    "nameCN": "波斯尼亚和黑塞哥维那",
+    "continent": "Europe"
+  },
+  {
+    "code": "BB",
+    "name": "Barbados",
+    "nameCN": "巴巴多斯",
+    "continent": "North America"
+  },
+  {
+    "code": "BD",
+    "name": "Bangladesh",
+    "nameCN": "孟加拉国",
+    "continent": "Asia"
+  },
+  {
+    "code": "BE",
+    "name": "Belgium",
+    "nameCN": "比利时",
+    "continent": "Europe"
+  },
+  {
+    "code": "BF",
+    "name": "Burkina Faso",
+    "nameCN": "布基纳法索",
+    "continent": "Africa"
+  },
+  {
+    "code": "BG",
+    "name": "Bulgaria",
+    "nameCN": "保加利亚",
+    "continent": "Europe"
+  },
+  {
+    "code": "BH",
+    "name": "Bahrain",
+    "nameCN": "巴林",
+    "continent": "Asia"
+  },
+  {
+    "code": "BI",
+    "name": "Burundi",
+    "nameCN": "布隆迪",
+    "continent": "Africa"
+  },
+  {
+    "code": "BJ",
+    "name": "Benin",
+    "nameCN": "贝宁",
+    "continent": "Africa"
+  },
+  {
+    "code": "BL",
+    "name": "St. Barthélemy",
+    "nameCN": "圣巴泰勒米",
+    "continent": "North America"
+  },
+  {
+    "code": "BM",
+    "name": "Bermuda",
+    "nameCN": "百慕大",
+    "continent": "North America"
+  },
+  {
+    "code": "BN",
+    "name": "Brunei",
+    "nameCN": "文莱",
+    "continent": "Asia"
+  },
+  {
+    "code": "BO",
+    "name": "Bolivia",
+    "nameCN": "玻利维亚",
+    "continent": "South America"
+  },
+  {
+    "code": "BQ",
+    "name": "Caribbean Netherlands",
+    "nameCN": "荷属加勒比区",
+    "continent": "North America"
+  },
+  {
+    "code": "BR",
+    "name": "Brazil",
+    "nameCN": "巴西",
+    "continent": "South America"
+  },
+  {
+    "code": "BS",
+    "name": "Bahamas",
+    "nameCN": "巴哈马",
+    "continent": "North America"
+  },
+  {
+    "code": "BT",
+    "name": "Bhutan",
+    "nameCN": "不丹",
+    "continent": "Asia"
+  },
+  {
+    "code": "BV",
+    "name": "Bouvet Island",
+    "nameCN": "布韦岛",
+    "continent": "Antarctica"
+  },
+  {
+    "code": "BW",
+    "name": "Botswana",
+    "nameCN": "博茨瓦纳",
+    "continent": "Africa"
+  },
+  {
+    "code": "BY",
+    "name": "Belarus",
+    "nameCN": "白俄罗斯",
+    "continent": "Europe"
+  },
+  {
+    "code": "BZ",
+    "name": "Belize",
+    "nameCN": "伯利兹",
+    "continent": "North America"
+  },
+  {
+    "code": "CA",
+    "name": "Canada",
+    "nameCN": "加拿大",
+    "continent": "North America"
+  },
+  {
+    "code": "CC",
+    "name": "Cocos (Keeling) Islands",
+    "nameCN": "科科斯（基林）群岛",
+    "continent": "Oceania"
+  },
+  {
+    "code": "CD",
+    "name": "Congo - Kinshasa",
+    "nameCN": "刚果（金）",
+    "continent": "Africa"
+  },
+  {
+    "code": "CF",
+    "name": "Central African Republic",
+    "nameCN": "中非共和国",
+    "continent": "Africa"
+  },
+  {
+    "code": "CG",
+    "name": "Congo - Brazzaville",
+    "nameCN": "刚果（布）",
+    "continent": "Africa"
+  },
+  {
+    "code": "CH",
+    "name": "Switzerland",
+    "nameCN": "瑞士",
+    "continent": "Europe"
+  },
+  {
+    "code": "CI",
+    "name": "Côte d’Ivoire",
+    "nameCN": "科特迪瓦",
+    "continent": "Africa"
+  },
+  {
+    "code": "CK",
+    "name": "Cook Islands",
+    "nameCN": "库克群岛",
+    "continent": "Oceania"
+  },
+  {
+    "code": "CL",
+    "name": "Chile",
+    "nameCN": "智利",
+    "continent": "South America"
+  },
+  {
+    "code": "CM",
+    "name": "Cameroon",
+    "nameCN": "喀麦隆",
+    "continent": "Africa"
+  },
+  {
+    "code": "CN",
+    "name": "China",
+    "nameCN": "中国",
+    "continent": "Asia"
+  },
+  {
+    "code": "CO",
+    "name": "Colombia",
+    "nameCN": "哥伦比亚",
+    "continent": "South America"
+  },
+  {
+    "code": "CR",
+    "name": "Costa Rica",
+    "nameCN": "哥斯达黎加",
+    "continent": "North America"
+  },
+  {
+    "code": "CU",
+    "name": "Cuba",
+    "nameCN": "古巴",
+    "continent": "North America"
+  },
+  {
+    "code": "CV",
+    "name": "Cape Verde",
+    "nameCN": "佛得角",
+    "continent": "Africa"
+  },
+  {
+    "code": "CW",
+    "name": "Curaçao",
+    "nameCN": "库拉索",
+    "continent": "North America"
+  },
+  {
+    "code": "CX",
+    "name": "Christmas Island",
+    "nameCN": "圣诞岛",
+    "continent": "Oceania"
+  },
+  {
+    "code": "CY",
+    "name": "Cyprus",
+    "nameCN": "塞浦路斯",
+    "continent": "Asia"
+  },
+  {
+    "code": "CZ",
+    "name": "Czechia",
+    "nameCN": "捷克",
+    "continent": "Europe"
+  },
+  {
+    "code": "DE",
+    "name": "Germany",
+    "nameCN": "德国",
+    "continent": "Europe"
+  },
+  {
+    "code": "DJ",
+    "name": "Djibouti",
+    "nameCN": "吉布提",
+    "continent": "Africa"
+  },
+  {
+    "code": "DK",
+    "name": "Denmark",
+    "nameCN": "丹麦",
+    "continent": "Europe"
+  },
+  {
+    "code": "DM",
+    "name": "Dominica",
+    "nameCN": "多米尼克",
+    "continent": "North America"
+  },
+  {
+    "code": "DO",
+    "name": "Dominican Republic",
+    "nameCN": "多米尼加共和国",
+    "continent": "North America"
+  },
+  {
+    "code": "DZ",
+    "name": "Algeria",
+    "nameCN": "阿尔及利亚",
+    "continent": "Africa"
+  },
+  {
+    "code": "EC",
+    "name": "Ecuador",
+    "nameCN": "厄瓜多尔",
+    "continent": "South America"
+  },
+  {
+    "code": "EE",
+    "name": "Estonia",
+    "nameCN": "爱沙尼亚",
+    "continent": "Europe"
+  },
+  {
+    "code": "EG",
+    "name": "Egypt",
+    "nameCN": "埃及",
+    "continent": "Africa"
+  },
+  {
+    "code": "EH",
+    "name": "Western Sahara",
+    "nameCN": "西撒哈拉",
+    "continent": "Africa"
+  },
+  {
+    "code": "ER",
+    "name": "Eritrea",
+    "nameCN": "厄立特里亚",
+    "continent": "Africa"
+  },
+  {
+    "code": "ES",
+    "name": "Spain",
+    "nameCN": "西班牙",
+    "continent": "Europe"
+  },
+  {
+    "code": "ET",
+    "name": "Ethiopia",
+    "nameCN": "埃塞俄比亚",
+    "continent": "Africa"
+  },
+  {
+    "code": "FI",
+    "name": "Finland",
+    "nameCN": "芬兰",
+    "continent": "Europe"
+  },
+  {
+    "code": "FJ",
+    "name": "Fiji",
+    "nameCN": "斐济",
+    "continent": "Oceania"
+  },
+  {
+    "code": "FK",
+    "name": "Falkland Islands",
+    "nameCN": "福克兰群岛",
+    "continent": "South America"
+  },
+  {
+    "code": "FM",
+    "name": "Micronesia",
+    "nameCN": "密克罗尼西亚",
+    "continent": "Oceania"
+  },
+  {
+    "code": "FO",
+    "name": "Faroe Islands",
+    "nameCN": "法罗群岛",
+    "continent": "Europe"
+  },
+  {
+    "code": "FR",
+    "name": "France",
+    "nameCN": "法国",
+    "continent": "Europe"
+  },
+  {
+    "code": "GA",
+    "name": "Gabon",
+    "nameCN": "加蓬",
+    "continent": "Africa"
+  },
+  {
+    "code": "GB",
+    "name": "United Kingdom",
+    "nameCN": "英国",
+    "continent": "Europe"
+  },
+  {
+    "code": "GD",
+    "name": "Grenada",
+    "nameCN": "格林纳达",
+    "continent": "North America"
+  },
+  {
+    "code": "GE",
+    "name": "Georgia",
+    "nameCN": "格鲁吉亚",
+    "continent": "Asia"
+  },
+  {
+    "code": "GF",
+    "name": "French Guiana",
+    "nameCN": "法属圭亚那",
+    "continent": "South America"
+  },
+  {
+    "code": "GG",
+    "name": "Guernsey",
+    "nameCN": "根西岛",
+    "continent": "Europe"
+  },
+  {
+    "code": "GH",
+    "name": "Ghana",
+    "nameCN": "加纳",
+    "continent": "Africa"
+  },
+  {
+    "code": "GI",
+    "name": "Gibraltar",
+    "nameCN": "直布罗陀",
+    "continent": "Europe"
+  },
+  {
+    "code": "GL",
+    "name": "Greenland",
+    "nameCN": "格陵兰",
+    "continent": "North America"
+  },
+  {
+    "code": "GM",
+    "name": "Gambia",
+    "nameCN": "冈比亚",
+    "continent": "Africa"
+  },
+  {
+    "code": "GN",
+    "name": "Guinea",
+    "nameCN": "几内亚",
+    "continent": "Africa"
+  },
+  {
+    "code": "GP",
+    "name": "Guadeloupe",
+    "nameCN": "瓜德罗普",
+    "continent": "North America"
+  },
+  {
+    "code": "GQ",
+    "name": "Equatorial Guinea",
+    "nameCN": "赤道几内亚",
+    "continent": "Africa"
+  },
+  {
+    "code": "GR",
+    "name": "Greece",
+    "nameCN": "希腊",
+    "continent": "Europe"
+  },
+  {
+    "code": "GS",
+    "name": "South Georgia & South Sandwich Islands",
+    "nameCN": "南乔治亚和南桑威奇群岛",
+    "continent": "Antarctica"
+  },
+  {
+    "code": "GT",
+    "name": "Guatemala",
+    "nameCN": "危地马拉",
+    "continent": "North America"
+  },
+  {
+    "code": "GU",
+    "name": "Guam",
+    "nameCN": "关岛",
+    "continent": "Oceania"
+  },
+  {
+    "code": "GW",
+    "name": "Guinea-Bissau",
+    "nameCN": "几内亚比绍",
+    "continent": "Africa"
+  },
+  {
+    "code": "GY",
+    "name": "Guyana",
+    "nameCN": "圭亚那",
+    "continent": "South America"
+  },
+  {
+    "code": "HK",
+    "name": "Hong Kong SAR China",
+    "nameCN": "中国香港特别行政区",
+    "continent": "Asia"
+  },
+  {
+    "code": "HM",
+    "name": "Heard & McDonald Islands",
+    "nameCN": "赫德岛和麦克唐纳群岛",
+    "continent": "Antarctica"
+  },
+  {
+    "code": "HN",
+    "name": "Honduras",
+    "nameCN": "洪都拉斯",
+    "continent": "North America"
+  },
+  {
+    "code": "HR",
+    "name": "Croatia",
+    "nameCN": "克罗地亚",
+    "continent": "Europe"
+  },
+  {
+    "code": "HT",
+    "name": "Haiti",
+    "nameCN": "海地",
+    "continent": "North America"
+  },
+  {
+    "code": "HU",
+    "name": "Hungary",
+    "nameCN": "匈牙利",
+    "continent": "Europe"
+  },
+  {
+    "code": "ID",
+    "name": "Indonesia",
+    "nameCN": "印度尼西亚",
+    "continent": "Asia"
+  },
+  {
+    "code": "IE",
+    "name": "Ireland",
+    "nameCN": "爱尔兰",
+    "continent": "Europe"
+  },
+  {
+    "code": "IL",
+    "name": "Israel",
+    "nameCN": "以色列",
+    "continent": "Asia"
+  },
+  {
+    "code": "IM",
+    "name": "Isle of Man",
+    "nameCN": "马恩岛",
+    "continent": "Europe"
+  },
+  {
+    "code": "IN",
+    "name": "India",
+    "nameCN": "印度",
+    "continent": "Asia"
+  },
+  {
+    "code": "IO",
+    "name": "British Indian Ocean Territory",
+    "nameCN": "英属印度洋领地",
+    "continent": "Asia"
+  },
+  {
+    "code": "IQ",
+    "name": "Iraq",
+    "nameCN": "伊拉克",
+    "continent": "Asia"
+  },
+  {
+    "code": "IR",
+    "name": "Iran",
+    "nameCN": "伊朗",
+    "continent": "Asia"
+  },
+  {
+    "code": "IS",
+    "name": "Iceland",
+    "nameCN": "冰岛",
+    "continent": "Europe"
+  },
+  {
+    "code": "IT",
+    "name": "Italy",
+    "nameCN": "意大利",
+    "continent": "Europe"
+  },
+  {
+    "code": "JE",
+    "name": "Jersey",
+    "nameCN": "泽西岛",
+    "continent": "Europe"
+  },
+  {
+    "code": "JM",
+    "name": "Jamaica",
+    "nameCN": "牙买加",
+    "continent": "North America"
+  },
+  {
+    "code": "JO",
+    "name": "Jordan",
+    "nameCN": "约旦",
+    "continent": "Asia"
+  },
+  {
+    "code": "JP",
+    "name": "Japan",
+    "nameCN": "日本",
+    "continent": "Asia"
+  },
+  {
+    "code": "KE",
+    "name": "Kenya",
+    "nameCN": "肯尼亚",
+    "continent": "Africa"
+  },
+  {
+    "code": "KG",
+    "name": "Kyrgyzstan",
+    "nameCN": "吉尔吉斯斯坦",
+    "continent": "Asia"
+  },
+  {
+    "code": "KH",
+    "name": "Cambodia",
+    "nameCN": "柬埔寨",
+    "continent": "Asia"
+  },
+  {
+    "code": "KI",
+    "name": "Kiribati",
+    "nameCN": "基里巴斯",
+    "continent": "Oceania"
+  },
+  {
+    "code": "KM",
+    "name": "Comoros",
+    "nameCN": "科摩罗",
+    "continent": "Africa"
+  },
+  {
+    "code": "KN",
+    "name": "St. Kitts & Nevis",
+    "nameCN": "圣基茨和尼维斯",
+    "continent": "North America"
+  },
+  {
+    "code": "KP",
+    "name": "North Korea",
+    "nameCN": "朝鲜",
+    "continent": "Asia"
+  },
+  {
+    "code": "KR",
+    "name": "South Korea",
+    "nameCN": "韩国",
+    "continent": "Asia"
+  },
+  {
+    "code": "KW",
+    "name": "Kuwait",
+    "nameCN": "科威特",
+    "continent": "Asia"
+  },
+  {
+    "code": "KY",
+    "name": "Cayman Islands",
+    "nameCN": "开曼群岛",
+    "continent": "North America"
+  },
+  {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "nameCN": "哈萨克斯坦",
+    "continent": "Asia"
+  },
+  {
+    "code": "LA",
+    "name": "Laos",
+    "nameCN": "老挝",
+    "continent": "Asia"
+  },
+  {
+    "code": "LB",
+    "name": "Lebanon",
+    "nameCN": "黎巴嫩",
+    "continent": "Asia"
+  },
+  {
+    "code": "LC",
+    "name": "St. Lucia",
+    "nameCN": "圣卢西亚",
+    "continent": "North America"
+  },
+  {
+    "code": "LI",
+    "name": "Liechtenstein",
+    "nameCN": "列支敦士登",
+    "continent": "Europe"
+  },
+  {
+    "code": "LK",
+    "name": "Sri Lanka",
+    "nameCN": "斯里兰卡",
+    "continent": "Asia"
+  },
+  {
+    "code": "LR",
+    "name": "Liberia",
+    "nameCN": "利比里亚",
+    "continent": "Africa"
+  },
+  {
+    "code": "LS",
+    "name": "Lesotho",
+    "nameCN": "莱索托",
+    "continent": "Africa"
+  },
+  {
+    "code": "LT",
+    "name": "Lithuania",
+    "nameCN": "立陶宛",
+    "continent": "Europe"
+  },
+  {
+    "code": "LU",
+    "name": "Luxembourg",
+    "nameCN": "卢森堡",
+    "continent": "Europe"
+  },
+  {
+    "code": "LV",
+    "name": "Latvia",
+    "nameCN": "拉脱维亚",
+    "continent": "Europe"
+  },
+  {
+    "code": "LY",
+    "name": "Libya",
+    "nameCN": "利比亚",
+    "continent": "Africa"
+  },
+  {
+    "code": "MA",
+    "name": "Morocco",
+    "nameCN": "摩洛哥",
+    "continent": "Africa"
+  },
+  {
+    "code": "MC",
+    "name": "Monaco",
+    "nameCN": "摩纳哥",
+    "continent": "Europe"
+  },
+  {
+    "code": "MD",
+    "name": "Moldova",
+    "nameCN": "摩尔多瓦",
+    "continent": "Europe"
+  },
+  {
+    "code": "ME",
+    "name": "Montenegro",
+    "nameCN": "黑山",
+    "continent": "Europe"
+  },
+  {
+    "code": "MF",
+    "name": "St. Martin",
+    "nameCN": "法属圣马丁",
+    "continent": "North America"
+  },
+  {
+    "code": "MG",
+    "name": "Madagascar",
+    "nameCN": "马达加斯加",
+    "continent": "Africa"
+  },
+  {
+    "code": "MH",
+    "name": "Marshall Islands",
+    "nameCN": "马绍尔群岛",
+    "continent": "Oceania"
+  },
+  {
+    "code": "MK",
+    "name": "North Macedonia",
+    "nameCN": "北马其顿",
+    "continent": "Europe"
+  },
+  {
+    "code": "ML",
+    "name": "Mali",
+    "nameCN": "马里",
+    "continent": "Africa"
+  },
+  {
+    "code": "MM",
+    "name": "Myanmar (Burma)",
+    "nameCN": "缅甸",
+    "continent": "Asia"
+  },
+  {
+    "code": "MN",
+    "name": "Mongolia",
+    "nameCN": "蒙古",
+    "continent": "Asia"
+  },
+  {
+    "code": "MO",
+    "name": "Macao SAR China",
+    "nameCN": "中国澳门特别行政区",
+    "continent": "Asia"
+  },
+  {
+    "code": "MP",
+    "name": "Northern Mariana Islands",
+    "nameCN": "北马里亚纳群岛",
+    "continent": "Oceania"
+  },
+  {
+    "code": "MQ",
+    "name": "Martinique",
+    "nameCN": "马提尼克",
+    "continent": "North America"
+  },
+  {
+    "code": "MR",
+    "name": "Mauritania",
+    "nameCN": "毛里塔尼亚",
+    "continent": "Africa"
+  },
+  {
+    "code": "MS",
+    "name": "Montserrat",
+    "nameCN": "蒙特塞拉特",
+    "continent": "North America"
+  },
+  {
+    "code": "MT",
+    "name": "Malta",
+    "nameCN": "马耳他",
+    "continent": "Europe"
+  },
+  {
+    "code": "MU",
+    "name": "Mauritius",
+    "nameCN": "毛里求斯",
+    "continent": "Africa"
+  },
+  {
+    "code": "MV",
+    "name": "Maldives",
+    "nameCN": "马尔代夫",
+    "continent": "Asia"
+  },
+  {
+    "code": "MW",
+    "name": "Malawi",
+    "nameCN": "马拉维",
+    "continent": "Africa"
+  },
+  {
+    "code": "MX",
+    "name": "Mexico",
+    "nameCN": "墨西哥",
+    "continent": "North America"
+  },
+  {
+    "code": "MY",
+    "name": "Malaysia",
+    "nameCN": "马来西亚",
+    "continent": "Asia"
+  },
+  {
+    "code": "MZ",
+    "name": "Mozambique",
+    "nameCN": "莫桑比克",
+    "continent": "Africa"
+  },
+  {
+    "code": "NA",
+    "name": "Namibia",
+    "nameCN": "纳米比亚",
+    "continent": "Africa"
+  },
+  {
+    "code": "NC",
+    "name": "New Caledonia",
+    "nameCN": "新喀里多尼亚",
+    "continent": "Oceania"
+  },
+  {
+    "code": "NE",
+    "name": "Niger",
+    "nameCN": "尼日尔",
+    "continent": "Africa"
+  },
+  {
+    "code": "NF",
+    "name": "Norfolk Island",
+    "nameCN": "诺福克岛",
+    "continent": "Oceania"
+  },
+  {
+    "code": "NG",
+    "name": "Nigeria",
+    "nameCN": "尼日利亚",
+    "continent": "Africa"
+  },
+  {
+    "code": "NI",
+    "name": "Nicaragua",
+    "nameCN": "尼加拉瓜",
+    "continent": "North America"
+  },
+  {
+    "code": "NL",
+    "name": "Netherlands",
+    "nameCN": "荷兰",
+    "continent": "Europe"
+  },
+  {
+    "code": "NO",
+    "name": "Norway",
+    "nameCN": "挪威",
+    "continent": "Europe"
+  },
+  {
+    "code": "NP",
+    "name": "Nepal",
+    "nameCN": "尼泊尔",
+    "continent": "Asia"
+  },
+  {
+    "code": "NR",
+    "name": "Nauru",
+    "nameCN": "瑙鲁",
+    "continent": "Oceania"
+  },
+  {
+    "code": "NU",
+    "name": "Niue",
+    "nameCN": "纽埃",
+    "continent": "Oceania"
+  },
+  {
+    "code": "NZ",
+    "name": "New Zealand",
+    "nameCN": "新西兰",
+    "continent": "Oceania"
+  },
+  {
+    "code": "OM",
+    "name": "Oman",
+    "nameCN": "阿曼",
+    "continent": "Asia"
+  },
+  {
+    "code": "PA",
+    "name": "Panama",
+    "nameCN": "巴拿马",
+    "continent": "North America"
+  },
+  {
+    "code": "PE",
+    "name": "Peru",
+    "nameCN": "秘鲁",
+    "continent": "South America"
+  },
+  {
+    "code": "PF",
+    "name": "French Polynesia",
+    "nameCN": "法属波利尼西亚",
+    "continent": "Oceania"
+  },
+  {
+    "code": "PG",
+    "name": "Papua New Guinea",
+    "nameCN": "巴布亚新几内亚",
+    "continent": "Oceania"
+  },
+  {
+    "code": "PH",
+    "name": "Philippines",
+    "nameCN": "菲律宾",
+    "continent": "Asia"
+  },
+  {
+    "code": "PK",
+    "name": "Pakistan",
+    "nameCN": "巴基斯坦",
+    "continent": "Asia"
+  },
+  {
+    "code": "PL",
+    "name": "Poland",
+    "nameCN": "波兰",
+    "continent": "Europe"
+  },
+  {
+    "code": "PM",
+    "name": "St. Pierre & Miquelon",
+    "nameCN": "圣皮埃尔和密克隆群岛",
+    "continent": "North America"
+  },
+  {
+    "code": "PN",
+    "name": "Pitcairn Islands",
+    "nameCN": "皮特凯恩群岛",
+    "continent": "Oceania"
+  },
+  {
+    "code": "PR",
+    "name": "Puerto Rico",
+    "nameCN": "波多黎各",
+    "continent": "North America"
+  },
+  {
+    "code": "PS",
+    "name": "Palestinian Territories",
+    "nameCN": "巴勒斯坦领土",
+    "continent": "Asia"
+  },
+  {
+    "code": "PT",
+    "name": "Portugal",
+    "nameCN": "葡萄牙",
+    "continent": "Europe"
+  },
+  {
+    "code": "PW",
+    "name": "Palau",
+    "nameCN": "帕劳",
+    "continent": "Oceania"
+  },
+  {
+    "code": "PY",
+    "name": "Paraguay",
+    "nameCN": "巴拉圭",
+    "continent": "South America"
+  },
+  {
+    "code": "QA",
+    "name": "Qatar",
+    "nameCN": "卡塔尔",
+    "continent": "Asia"
+  },
+  {
+    "code": "RE",
+    "name": "Réunion",
+    "nameCN": "留尼汪",
+    "continent": "Africa"
+  },
+  {
+    "code": "RO",
+    "name": "Romania",
+    "nameCN": "罗马尼亚",
+    "continent": "Europe"
+  },
+  {
+    "code": "RS",
+    "name": "Serbia",
+    "nameCN": "塞尔维亚",
+    "continent": "Europe"
+  },
+  {
+    "code": "RU",
+    "name": "Russia",
+    "nameCN": "俄罗斯",
+    "continent": "Europe"
+  },
+  {
+    "code": "RW",
+    "name": "Rwanda",
+    "nameCN": "卢旺达",
+    "continent": "Africa"
+  },
+  {
+    "code": "SA",
+    "name": "Saudi Arabia",
+    "nameCN": "沙特阿拉伯",
+    "continent": "Asia"
+  },
+  {
+    "code": "SB",
+    "name": "Solomon Islands",
+    "nameCN": "所罗门群岛",
+    "continent": "Oceania"
+  },
+  {
+    "code": "SC",
+    "name": "Seychelles",
+    "nameCN": "塞舌尔",
+    "continent": "Africa"
+  },
+  {
+    "code": "SD",
+    "name": "Sudan",
+    "nameCN": "苏丹",
+    "continent": "Africa"
+  },
+  {
+    "code": "SE",
+    "name": "Sweden",
+    "nameCN": "瑞典",
+    "continent": "Europe"
+  },
+  {
+    "code": "SG",
+    "name": "Singapore",
+    "nameCN": "新加坡",
+    "continent": "Asia"
+  },
+  {
+    "code": "SH",
+    "name": "St. Helena",
+    "nameCN": "圣赫勒拿",
+    "continent": "Africa"
+  },
+  {
+    "code": "SI",
+    "name": "Slovenia",
+    "nameCN": "斯洛文尼亚",
+    "continent": "Europe"
+  },
+  {
+    "code": "SJ",
+    "name": "Svalbard & Jan Mayen",
+    "nameCN": "斯瓦尔巴和扬马延",
+    "continent": "Europe"
+  },
+  {
+    "code": "SK",
+    "name": "Slovakia",
+    "nameCN": "斯洛伐克",
+    "continent": "Europe"
+  },
+  {
+    "code": "SL",
+    "name": "Sierra Leone",
+    "nameCN": "塞拉利昂",
+    "continent": "Africa"
+  },
+  {
+    "code": "SM",
+    "name": "San Marino",
+    "nameCN": "圣马力诺",
+    "continent": "Europe"
+  },
+  {
+    "code": "SN",
+    "name": "Senegal",
+    "nameCN": "塞内加尔",
+    "continent": "Africa"
+  },
+  {
+    "code": "SO",
+    "name": "Somalia",
+    "nameCN": "索马里",
+    "continent": "Africa"
+  },
+  {
+    "code": "SR",
+    "name": "Suriname",
+    "nameCN": "苏里南",
+    "continent": "South America"
+  },
+  {
+    "code": "SS",
+    "name": "South Sudan",
+    "nameCN": "南苏丹",
+    "continent": "Africa"
+  },
+  {
+    "code": "ST",
+    "name": "São Tomé & Príncipe",
+    "nameCN": "圣多美和普林西比",
+    "continent": "Africa"
+  },
+  {
+    "code": "SV",
+    "name": "El Salvador",
+    "nameCN": "萨尔瓦多",
+    "continent": "North America"
+  },
+  {
+    "code": "SX",
+    "name": "Sint Maarten",
+    "nameCN": "荷属圣马丁",
+    "continent": "North America"
+  },
+  {
+    "code": "SY",
+    "name": "Syria",
+    "nameCN": "叙利亚",
+    "continent": "Asia"
+  },
+  {
+    "code": "SZ",
+    "name": "Eswatini",
+    "nameCN": "斯威士兰",
+    "continent": "Africa"
+  },
+  {
+    "code": "TC",
+    "name": "Turks & Caicos Islands",
+    "nameCN": "特克斯和凯科斯群岛",
+    "continent": "North America"
+  },
+  {
+    "code": "TD",
+    "name": "Chad",
+    "nameCN": "乍得",
+    "continent": "Africa"
+  },
+  {
+    "code": "TF",
+    "name": "French Southern Territories",
+    "nameCN": "法属南部领地",
+    "continent": "Antarctica"
+  },
+  {
+    "code": "TG",
+    "name": "Togo",
+    "nameCN": "多哥",
+    "continent": "Africa"
+  },
+  {
+    "code": "TH",
+    "name": "Thailand",
+    "nameCN": "泰国",
+    "continent": "Asia"
+  },
+  {
+    "code": "TJ",
+    "name": "Tajikistan",
+    "nameCN": "塔吉克斯坦",
+    "continent": "Asia"
+  },
+  {
+    "code": "TK",
+    "name": "Tokelau",
+    "nameCN": "托克劳",
+    "continent": "Oceania"
+  },
+  {
+    "code": "TL",
+    "name": "Timor-Leste",
+    "nameCN": "东帝汶",
+    "continent": "Asia"
+  },
+  {
+    "code": "TM",
+    "name": "Turkmenistan",
+    "nameCN": "土库曼斯坦",
+    "continent": "Asia"
+  },
+  {
+    "code": "TN",
+    "name": "Tunisia",
+    "nameCN": "突尼斯",
+    "continent": "Africa"
+  },
+  {
+    "code": "TO",
+    "name": "Tonga",
+    "nameCN": "汤加",
+    "continent": "Oceania"
+  },
+  {
+    "code": "TR",
+    "name": "Türkiye",
+    "nameCN": "土耳其",
+    "continent": "Asia"
+  },
+  {
+    "code": "TT",
+    "name": "Trinidad & Tobago",
+    "nameCN": "特立尼达和多巴哥",
+    "continent": "North America"
+  },
+  {
+    "code": "TV",
+    "name": "Tuvalu",
+    "nameCN": "图瓦卢",
+    "continent": "Oceania"
+  },
+  {
+    "code": "TW",
+    "name": "Taiwan",
+    "nameCN": "台湾",
+    "continent": "Asia"
+  },
+  {
+    "code": "TZ",
+    "name": "Tanzania",
+    "nameCN": "坦桑尼亚",
+    "continent": "Africa"
+  },
+  {
+    "code": "UA",
+    "name": "Ukraine",
+    "nameCN": "乌克兰",
+    "continent": "Europe"
+  },
+  {
+    "code": "UG",
+    "name": "Uganda",
+    "nameCN": "乌干达",
+    "continent": "Africa"
+  },
+  {
+    "code": "UM",
+    "name": "U.S. Outlying Islands",
+    "nameCN": "美国本土外小岛屿",
+    "continent": "Oceania"
+  },
+  {
+    "code": "US",
+    "name": "United States",
+    "nameCN": "美国",
+    "continent": "North America"
+  },
+  {
+    "code": "UY",
+    "name": "Uruguay",
+    "nameCN": "乌拉圭",
+    "continent": "South America"
+  },
+  {
+    "code": "UZ",
+    "name": "Uzbekistan",
+    "nameCN": "乌兹别克斯坦",
+    "continent": "Asia"
+  },
+  {
+    "code": "VA",
+    "name": "Vatican City",
+    "nameCN": "梵蒂冈",
+    "continent": "Europe"
+  },
+  {
+    "code": "VC",
+    "name": "St. Vincent & Grenadines",
+    "nameCN": "圣文森特和格林纳丁斯",
+    "continent": "North America"
+  },
+  {
+    "code": "VE",
+    "name": "Venezuela",
+    "nameCN": "委内瑞拉",
+    "continent": "South America"
+  },
+  {
+    "code": "VG",
+    "name": "British Virgin Islands",
+    "nameCN": "英属维尔京群岛",
+    "continent": "North America"
+  },
+  {
+    "code": "VI",
+    "name": "U.S. Virgin Islands",
+    "nameCN": "美属维尔京群岛",
+    "continent": "North America"
+  },
+  {
+    "code": "VN",
+    "name": "Vietnam",
+    "nameCN": "越南",
+    "continent": "Asia"
+  },
+  {
+    "code": "VU",
+    "name": "Vanuatu",
+    "nameCN": "瓦努阿图",
+    "continent": "Oceania"
+  },
+  {
+    "code": "WF",
+    "name": "Wallis & Futuna",
+    "nameCN": "瓦利斯和富图纳",
+    "continent": "Oceania"
+  },
+  {
+    "code": "WS",
+    "name": "Samoa",
+    "nameCN": "萨摩亚",
+    "continent": "Oceania"
+  },
+  {
+    "code": "YE",
+    "name": "Yemen",
+    "nameCN": "也门",
+    "continent": "Asia"
+  },
+  {
+    "code": "YT",
+    "name": "Mayotte",
+    "nameCN": "马约特",
+    "continent": "Africa"
+  },
+  {
+    "code": "ZA",
+    "name": "South Africa",
+    "nameCN": "南非",
+    "continent": "Africa"
+  },
+  {
+    "code": "ZM",
+    "name": "Zambia",
+    "nameCN": "赞比亚",
+    "continent": "Africa"
+  },
+  {
+    "code": "ZW",
+    "name": "Zimbabwe",
+    "nameCN": "津巴布韦",
+    "continent": "Africa"
+  }
+]
