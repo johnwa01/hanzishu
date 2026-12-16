@@ -122,3 +122,10 @@ body[data-page="index"]{background:#dbe9dc}body[data-page="index"] .content{padd
 
 /* v4.5: match the learning screenshots to the selected language. */
 html:not([lang^="zh"]) .learn-image-zh,html[lang^="zh"] .learn-image-en{display:none}
+
+/* v5.3: keep the full navigation expanded on phones, matching the desktop menu. */
+@media(max-width:650px){
+  .nav-toggle{display:none}
+  .navrow nav{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;gap:2px 16px;padding:4px 0 12px}
+  .navrow nav a{font-size:14px;padding:6px 0;border-bottom-width:2px}
+}
