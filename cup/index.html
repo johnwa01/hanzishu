@@ -1,6 +1,19 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>Home | Hanzishu Cup</title><link href="/cup/css/cup.css?v=5.4" rel="stylesheet"/><style>html.cup-language-pending body{visibility:hidden}</style><script>(function(){try{var saved=localStorage.getItem('hanzishu.cup.language');var lang=(saved==='en'||saved==='zh')?saved:(navigator.language.startsWith('zh')?'zh':'en');if(lang==='zh'){var root=document.documentElement;root.classList.add('cup-language-pending');window.cupLanguageFallback=setTimeout(function(){root.classList.remove('cup-language-pending');},8000);}}catch(e){}})();</script></head>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>Home | Hanzishu Cup</title><link href="/cup/css/cup.css?v=5.4" rel="stylesheet"/><style>html.cup-language-pending body{visibility:hidden}</style><script>(function(){try{var saved=localStorage.getItem('hanzishu.cup.language');var lang=(saved==='en'||saved==='zh')?saved:(navigator.language.startsWith('zh')?'zh':'en');if(lang==='zh'){var root=document.documentElement;root.classList.add('cup-language-pending');window.cupLanguageFallback=setTimeout(function(){root.classList.remove('cup-language-pending');},8000);}}catch(e){}})();</script><style>
+.home-past { margin-top: 8px; padding: 28px 30px; background: white; border: 1px solid var(--line); border-radius: 14px; }
+.home-past > h2 { text-align: center; margin: 0 0 22px; font-size: clamp(23px, 3vw, 30px); color: var(--green); }
+.home-past .past-years { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.home-past .past-year { display: flex; flex-direction: column; gap: 10px; padding: 22px 20px; text-align: center; border-radius: 10px; background: #eaf2e9; }
+.home-past .past-year + .past-year { background: #f8f0dc; }
+.home-past .past-year + .past-year h3, .home-past .past-year + .past-year .past-stats { color: #795820; }
+.home-past h3 { font-size: 23px; line-height: 1.3; margin: 0; color: var(--green); }
+.home-past p { max-width: none; }
+.home-past .past-stats { font-weight: 650; font-size: 17px; color: var(--green); }
+.home-past .past-champion { font-weight: 700; color: var(--dark); margin-top: 4px; }
+.home-past .past-feature { font-size: 16px; }
+@media (max-width: 650px) { .home-past { padding: 22px 18px; } .home-past .past-years { grid-template-columns: 1fr; } .home-past .past-year { padding: 20px 14px; } }
+</style></head>
 <body data-page="index" data-title="menu.index">
 <div id="header"></div><main class="wrap content" id="content"><section aria-labelledby="cup-hero-title" class="hero cup-hero">
 <div class="cup-hero-copy">
@@ -9,5 +22,23 @@
 <p class="hero-slogan" data-i18n="footer">Learning Chinese through Competition · Dual Shape and Sound Pathways</p>
 <p class="home-dates" data-i18n="home.dates">Competition: April 5–13 · Award announcement: April 20 (Chinese Language Day)</p><div class="hero-registration"><span aria-hidden="true" class="hero-dot"></span><span data-i18n="register.title.desc">Advance school registration is welcome.</span></div>
 <div class="hero-actions"><a class="primary" data-i18n="menu.register" href="/cup/register.html?v=4.9">Registration &amp; Inquiries</a><a class="secondary" data-i18n="menu.info" href="/cup/info.html?v=4.9">Competition Info</a></div></div>
-</section></main><div id="footer"></div>
+</section>
+<section class="section home-past" aria-labelledby="home-past-title">
+<h2 id="home-past-title" data-i18n="home.past.title">Past Hanzishu Cups</h2>
+<div class="past-years">
+<article class="past-year">
+<h3>2025</h3>
+<p class="past-stats" data-i18n="home.past.2025.stats">12 countries · 600+ students</p>
+<p class="past-champion" data-i18n="home.past.2025.champion">2025 Champion: Du Nisen (杜尼森)</p>
+<p class="past-feature" data-i18n="home.past.2025.quote">“I did well because Hanzishu is simple.”</p>
+</article>
+<article class="past-year">
+<h3>2026</h3>
+<p class="past-stats" data-i18n="home.past.2026.stats">18 countries · 1,000+ students</p>
+<p class="past-champion" data-i18n="home.past.2026.champion">2026 Champion: Huiyan Lin</p>
+<p class="past-feature" data-i18n="home.past.2026.detail">60 Hanzi per minute with Hanzishu Pictographic Input</p>
+</article>
+</div>
+</section>
+</main><div id="footer"></div>
 <noscript><p class="wrap">Please enable JavaScript for navigation and language selection. 请启用 JavaScript。</p></noscript><script defer="" src="/cup/js/common.js?v=4.9"></script></body></html>
