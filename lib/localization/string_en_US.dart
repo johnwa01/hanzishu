@@ -730,4 +730,5 @@ var theString_en_US = [
   Local(720, "Read and type Hanzi from this lesson."),
   Local(721, "Typing Practice"),
   Local(722, "Weekly Typing with Wang Laoshi"),
+  Local(723, "The 3rd Hanzishu Cup Global Youth Chinese Character Input Competition"),
 ];

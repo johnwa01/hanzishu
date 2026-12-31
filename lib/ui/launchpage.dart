@@ -431,6 +431,7 @@ class _LaunchPageState extends State<LaunchPage> {
         spacing: gap,
         runSpacing: gap,
         children: [
+          getCupBanner(availableWidth),
           getHomeFeatureCard(
             title: getString(91),
             subtitle: getString(575), //"Learn Chinese through the Shape-Sequence Approach.",
@@ -513,6 +514,51 @@ class _LaunchPageState extends State<LaunchPage> {
             },
           ),
         ],
+      ),
+    );
+  }
+
+  Widget getCupBanner(double width) {
+    final double ratio = getSizeRatioWithLimit();
+    const Color color = Colors.brown;
+
+    return Material(
+      color: Colors.transparent,
+      child: InkWell(
+        borderRadius: BorderRadius.circular(18 * ratio),
+        onTap: () {
+          launchUrl(
+            Uri.parse('https://hanzishu.com/cup'),
+            webOnlyWindowName: '_self',
+          );
+        },
+        child: Container(
+          width: width,
+          padding: EdgeInsets.all(16 * ratio),
+          decoration: BoxDecoration(
+            color: color.withOpacity(0.06),
+            borderRadius: BorderRadius.circular(18 * ratio),
+            border: Border.all(color: color.withOpacity(0.15)),
+          ),
+          child: Row(
+            children: [
+              Icon(Icons.emoji_events_rounded, color: color, size: 32 * ratio),
+              SizedBox(width: 12 * ratio),
+              Expanded(
+                child: Text(
+                  getString(723),
+                  style: TextStyle(
+                    color: color,
+                    fontSize: 19 * ratio,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+              ),
+              SizedBox(width: 10 * ratio),
+              Icon(Icons.arrow_forward_rounded, color: color, size: 22 * ratio),
+            ],
+          ),
+        ),
       ),
     );
   }
