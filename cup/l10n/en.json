@@ -140,7 +140,7 @@
   "team.3.name": "John Zhongqi Wang",
   "team.3.bio": "Founder of Hanzishu and former senior engineer at Microsoft. He holds multiple U.S. and Chinese patents in Hanzi digital technology, advocates the Shape-Sequence teaching approach, and received the 2026 WAFLT Innovation Award.",
   "team.4.name": "Zi Deng",
-  "team.4.bio": "Former television reporter and producer-director.",
+  "team.4.bio": "Former television reporter and producer-director with experience in interviews, documentary production and major events. Founder of Seattle-based Serendipity Events, specializing in event planning and visual media.",
   "advisor.1.affiliation": "University of California, Davis",
   "advisor.1.bio": "His research interests include Chinese linguistics, second language acquisition, Chinese language pedagogy and educational technology. He has contributed to Chinese teaching resources and the Chinese Breeze graded reader series.",
   "advisor.2.affiliation": "China National Academy of Educational Sciences",
@@ -409,5 +409,17 @@
   "detail.wang-zhongqi.p8": "Recipient of the 2026 WAFLT Innovation Award (Washington Association for Language Teaching)",
   "detail.wang-zhongqi.p9": "He has long been dedicated to integrating computer technology with Chinese language education and advocates a dual-path approach to learning Chinese through character shape and sound. Through the Hanzishu pictographic input method, Shape-Sequence Dictionary, Hanzi learning tree, and a series of courses, he helps learners establish a learning path based on Hanzi character shapes.",
   "detail.wang-zhongqi.p10": "The educational tools he developed have been piloted in a number of overseas K–12 schools, universities, and Chinese language schools.",
-  "detail.wang-zhongqi.p11": "As one of the founders of the Hanzishu Cup Global Youth Hanzi Typing Competition, he is committed to advancing innovation in Hanzi learning and the development of Chinese language education worldwide through learning by competition and the dual-path approach of shape and sound."
+  "detail.wang-zhongqi.p11": "As one of the founders of the Hanzishu Cup Global Youth Hanzi Typing Competition, he is committed to advancing innovation in Hanzi learning and the development of Chinese language education worldwide through learning by competition and the dual-path approach of shape and sound.",
+  "org.6.name": "Chinese Language Teachers’ Federation of Australia (CLTFA)",
+  "org.6.bio": "Established in 1995, CLTFA brings together Chinese language teachers’ associations and societies across Australia. It advances Chinese language education through professional development, academic conferences, teaching resources and collaboration.",
+  "committee.rep.1.bio": "Founding director of the GTA Chinese Language Test Centre and a Level-A Chinese proficiency test examiner. Founder of the International Chinese Education Exchange Platform and the Mandarin Panda Youth Chinese Talent Competition.",
+  "committee.rep.2.bio": "An experienced educator in Philippine Chinese language education since 1973 and co-founder of the Philippine Chinese Education Research Center in 1991. Council member of the International Society for Chinese Language Teaching.",
+  "committee.rep.3.name": "Dr. Fuxin Li",
+  "committee.rep.3.role": "President, Chinese Language Teachers’ Federation of Australia (CLTFA)",
+  "committee.rep.3.bio": "A Chinese-Australian educator with a PhD from Monash University and over 30 years in Chinese and community language education. Founding president of the Oceania Chinese Language Teaching Society and founder and principal of the Australian School of Contemporary Chinese.",
+  "detail.li-fuxin.p1": "Dr. Fuxin Li is a Chinese-Australian educator who earned his PhD at Monash University. He has worked in Chinese and community language education for more than three decades. He leads the Chinese Language Teachers’ Federation of Australia and is the founding president of the Oceania Chinese Language Teaching Society.",
+  "detail.li-fuxin.p2": "His professional service includes leadership roles in Community Languages Australia, the ACT Community Language Schools Association and the Canberra Chinese Language Teachers Society. He established the Australian School of Contemporary Chinese and serves as its principal.",
+  "detail.li-fuxin.p3": "His academic appointments include an honorary professorship at Liaoning University, postgraduate advisory roles at Peking University and Shandong University, doctoral supervision at Nanjing Normal University, and membership of the academic advisory board of the Sydney Institute for Community Languages Education at the University of Sydney.",
+  "detail.li-fuxin.p4": "His research explores educational theory and anthropology, Chinese language teaching internationally, and the development of community language education. His contributions have been recognized by awards for outstanding service to overseas Chinese education and community languages education, as well as recognition among the Top Ten Outstanding Chinese Australians.",
+  "detail.li-fuxin.source": "Biographical reference: Chinese Language Teachers’ Association of NSW"
 }
